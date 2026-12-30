@@ -1,0 +1,91 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/milestone_one.gd" id="main"]
+[ext_resource type="Script" path="res://scripts/world/island_world.gd" id="world"]
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="player"]
+[ext_resource type="Script" path="res://scripts/player/follow_camera.gd" id="follow"]
+[ext_resource type="Script" path="res://scripts/ui/touch_controls.gd" id="touch"]
+[ext_resource type="Script" path="res://scripts/ui/desktop_controls.gd" id="desktop"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sky_material"]
+sky_top_color = Color(0.5529, 0.7294, 0.8235, 1)
+sky_horizon_color = Color(0.8627, 0.9137, 0.9255, 1)
+sky_curve = 0.2
+ground_bottom_color = Color(0.8627, 0.9137, 0.9255, 1)
+ground_horizon_color = Color(0.8627, 0.9137, 0.9255, 1)
+sun_angle_max = 0.0
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("sky_material")
+process_mode = 1
+radiance_size = 1
+
+[sub_resource type="Environment" id="environment"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.7152, 0.7354, 0.7977, 1)
+ambient_light_sky_contribution = 0.0
+reflected_light_source = 1
+tonemap_mode = 0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.8627, 0.9137, 0.9255, 1)
+fog_light_energy = 1.0
+fog_density = 0.72
+fog_sky_affect = 0.0
+fog_depth_curve = 1.0
+fog_depth_begin = 110.0
+fog_depth_end = 820.0
+
+[sub_resource type="CapsuleShape3D" id="capsule"]
+radius = 0.38
+height = 1.7
+
+[node name="MilestoneOne" type="Node3D"]
+script = ExtResource("main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.788011, -0.39574, 0.471624, 0, 0.766044, 0.642788, -0.615661, -0.506524, 0.603651, 0, 30, 0)
+light_color = Color(1, 0.9731, 0.9212, 1)
+light_energy = 0.668
+light_specular = 0.0
+shadow_enabled = true
+shadow_blur = 3.0
+shadow_normal_bias = 2.0
+directional_shadow_mode = 0
+directional_shadow_max_distance = 60.0
+
+[node name="World" type="Node3D" parent="."]
+script = ExtResource("world")
+
+[node name="Player" type="CharacterBody3D" parent="." node_paths=PackedStringArray("visual")]
+script = ExtResource("player")
+visual = NodePath("Visual")
+
+[node name="Shape" type="CollisionShape3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("capsule")
+
+[node name="Visual" type="Node3D" parent="Player"]
+
+[node name="FollowCamera" type="Node3D" parent="." node_paths=PackedStringArray("player")]
+script = ExtResource("follow")
+player = NodePath("../Player")
+
+[node name="TouchControls" type="CanvasLayer" parent="."]
+script = ExtResource("touch")
+
+[node name="DesktopControls" type="Node" parent="."]
+script = ExtResource("desktop")
+
+[node name="Meter" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="Meter"]
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 160.0
+offset_bottom = 44.0

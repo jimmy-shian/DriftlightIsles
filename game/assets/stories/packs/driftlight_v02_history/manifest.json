@@ -1,0 +1,9 @@
+{
+	"pack_id": "driftlight_v02_history",
+	"schema_version": 1,
+	"content_version": "1.0.0",
+	"title": "歷史片段",
+	"order": 20,
+	"dependencies": [],
+	"provided_event_ids": []
+}

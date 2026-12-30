@@ -1,0 +1,33 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 7 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "DECOR-02_wooden_planter"
+Subject: Handcrafted rectangular wooden plank planter box holding tiny delicate cream and dusty-pink meadow blossoms with muted sage foliage.
+
+2) id: "DECOR-03_starlight_windchime"
+Subject: Slender curved warm-wood tabletop stand holding hanging translucent pale mist-blue and gold starlight crystal windchime pendants (gentle, NO lens glare).
+
+3) id: "DECOR-04_dried_flower_bouquet"
+Subject: Cozy handcrafted tied bundle of dried starlight ivory blossoms, pale golden wheat stalks, and muted sage herbs bound with braided twine.
+
+4) id: "RELIC-01_wind_monolith_plinth"
+Subject: Empty weathered octagonal stacked limestone relic pedestal base with delicate moss specks and shallow central circular mounting recess (NO statue on top).
+
+5) id: "RELIC-02_wind_monolith_s0"
+Subject: Quiet ancient weathered warm-grey limestone standing monolith sculpted with minimalist abstract soaring bird curves (NO sci-fi symbols, NO text).
+
+6) id: "RELIC-03_wind_monolith_s1"
+Subject: Replica standing monolith carved from translucent pale jade-celadon mineral stone with delicate faint pale-gold starlight veins (clearly distinct from grey stone S0).
+
+7) id: "RELIC-04_passage_seal"
+Subject: Thick heavy circular weathered pale-grey carved limestone passage sealing disc with concentric minimal geometric rings (NO readable runes).
+
+When all 7 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"DECOR-02_wooden_planter","path":"..."},{"id":"DECOR-03_starlight_windchime","path":"..."},{"id":"DECOR-04_dried_flower_bouquet","path":"..."},{"id":"RELIC-01_wind_monolith_plinth","path":"..."},{"id":"RELIC-02_wind_monolith_s0","path":"..."},{"id":"RELIC-03_wind_monolith_s1","path":"..."},{"id":"RELIC-04_passage_seal","path":"..."}]

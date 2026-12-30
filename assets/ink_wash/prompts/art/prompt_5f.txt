@@ -1,0 +1,30 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "TRAV-14_backpack_orbit_charm"
+Subject: Small delicate floating starlight crystal orbit charm pendant (pale mist-blue crystal diamond surrounded by thin matte pale-gold wire ring orbit).
+
+2) id: "TRAV-15_traveler_satchel"
+Subject: Cozy handcrafted rounded warm-brown soft leather cross-body satchel bag with matte brass rectangular buckle, thin leather strap, and tiny hanging cream star tag.
+
+3) id: "TRAV-16_flower_hat_mask"
+Subject: Small original woven cream petal cap hat resting gently beside a minimalist pale ivory ceramic spirit mask with two quiet round dot openings (original design, NO franchise symbols).
+
+4) id: "TRAV-17_ancient_spirit_silhouette"
+Subject: Quiet translucent-toned storybook memory silhouette of an ancient hooded traveler (2.2 head-to-body ratio, raw-linen & pale ochre shawl, strictly NO arms/hands/sleeves, calm dot eyes).
+
+5) id: "TOOL-03_wind_breeze_box"
+Subject: Small cozy handcrafted wooden-and-crystal wind breeze glider charm box (slender carved timber cradle holding a tiny translucent mist-blue swirling air crystal, NOT mechanical engine).
+
+6) id: "TRAV-10_hem_trims_pins"
+Subject: Neat trio of tiny handcrafted traveler cloak accessory pins arranged loosely together with clear gaps: one small matte-gold star hair clip, one muted sage leaf lapel brooch, and one pale warm-amber teardrop glow charm.
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"TRAV-14_backpack_orbit_charm","path":"..."},{"id":"TRAV-15_traveler_satchel","path":"..."},{"id":"TRAV-16_flower_hat_mask","path":"..."},{"id":"TRAV-17_ancient_spirit_silhouette","path":"..."},{"id":"TOOL-03_wind_breeze_box","path":"..."},{"id":"TRAV-10_hem_trims_pins","path":"..."}]

@@ -1,0 +1,35 @@
+Use reference image 1 (v7_1_B_ink_wash.jpg) ONLY for art technique and watercolor palette (Direction B Japanese fountain-pen ink-wash watercolor). Use reference image 2 (meadow explorer) and reference image 3 (starlight night) ONLY for exact outfit colors/motifs while STRICTLY keeping NO arms, NO hands, NO sleeves, NO sleeve holes.
+STRICT STYLE RULES:
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain.
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/plastic/glossy highlights, NO bright neon halo bloom, NO pure black outlines, NO cast ground shadows, NO labels/frames.
+- For traveler outfits: 2.2 head-to-body ratio, round wrapped cloth hood, two simple tiny dark dot eyes, calm short mouth, closed bell cloak, thin matte gold floating halo, two tiny rounded shoes. STRICTLY NO ARMS, NO HANDS, NO SLEEVES.
+- For fish (D-033): ONLY tiny soft glowing warm-gold or pale-cyan dot eyes, NO pupils, NO mouths.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 7 separate high-resolution images sequentially (each 1:1 square, single centered subject, generous flat chroma margin):
+
+1) id: "FISH-02_brook_dace"
+Background: NEON GREEN (#00E676). Gentle slim brook dace ornamental fish in horizontal 3/4 view, pale jade-silver and cream watercolor washes, tiny warm-gold dot eyes.
+
+2) id: "FISH-03_cloud_fin"
+Background: NEON GREEN (#00E676). Airy cloud-fin ornamental fish in horizontal 3/4 view, soft ivory and mist-blue ribbon twin tail fins, tiny warm-gold dot eyes.
+
+3) id: "FISH-04_frost_minnow"
+Background: NEON GREEN (#00E676). Tiny graceful frost minnow fish in horizontal 3/4 view, translucent pale ice-blue snowflake tail fins, tiny pale-cyan dot eyes.
+
+4) id: "TRAV-02_meadow_explorer"
+Background: NEON MAGENTA (#E040FB). Standing front-3/4 Meadow Explorer Traveler matching reference image 2 colors (muted grey-green shoulder wrap, soft moss-sage bell cloak, tiny leather satchel resting against side), strictly NO arms/hands/sleeves.
+
+5) id: "TRAV-03_starlight_night"
+Background: NEON MAGENTA (#E040FB). Standing front-3/4 Starlight Night Traveler matching reference image 3 colors (deep muted indigo-slate cloak with delicate pale-gold crescent/star trim and soft cream collar), strictly NO arms/hands/sleeves.
+
+6) id: "TRAV-05_meadow_explorer_glider"
+Background: NEON MAGENTA (#E040FB). Open-wing gliding Meadow Explorer Traveler soaring diagonally forward-left: closed moss-sage bell cloak with collar-attached sleeveless dual wing-cape panels sweeping back, thin gold halo, strictly NO arms/hands/sleeves.
+
+7) id: "TRAV-06_starlight_night_glider"
+Background: NEON MAGENTA (#E040FB). Open-wing gliding Starlight Night Traveler soaring diagonally forward-left: closed muted indigo-slate bell cloak with collar-attached sleeveless star-trimmed dual wing-cape sweeping back, thin gold halo, strictly NO arms/hands/sleeves.
+
+When all 7 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FISH-02_brook_dace","path":"..."},{"id":"FISH-03_cloud_fin","path":"..."},{"id":"FISH-04_frost_minnow","path":"..."},{"id":"TRAV-02_meadow_explorer","path":"..."},{"id":"TRAV-03_starlight_night","path":"..."},{"id":"TRAV-05_meadow_explorer_glider","path":"..."},{"id":"TRAV-06_starlight_night_glider","path":"..."}]

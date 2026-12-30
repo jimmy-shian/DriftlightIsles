@@ -1,0 +1,36 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath (except the floating islet itself), NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered subject with generous flat chroma margin on all 4 sides):
+
+1) id: "HARV-05_ice_outcrop"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Natural cold-island harvestable ice outcrop with blunt translucent mist-blue faceted ice shards emerging from a cozy low snow-dusted grey rock base.
+
+2) id: "HARV-06_crystal_cluster"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Flight-crystal harvest node: 4 uneven slender pale cyan-gold watercolor crystals set neatly in a small warm mossy limestone socket.
+
+3) id: "HARV-07_celestial_starstone"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Celestial starstone ore boulder: deep slate-indigo faceted rock laced with delicate muted pale-gold mineral starlight veins (NO intense neon glow).
+
+4) id: "HARV-08_bamboo_grove"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Graceful compact cluster of smooth rounded sage-green bamboo culms with delicate node rings and soft cloud-like watercolor bamboo leaf sprays.
+
+5) id: "ISL-06_floating_islet"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Small natural floating route islet diorama in 3/4 oblique view: soft muted sage grassy dome perched atop a layered faceted ochre-grey tapering floating rock cone underside (NO trees, NO buildings, NO grass overhang clutter).
+
+6) id: "HARV-04_clay_bank"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Harvestable riverbank terraced clay deposit: warm muted terracotta-ochre stepped clay layers rimmed with smooth small grey pebbles.
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"HARV-05_ice_outcrop","path":"..."},{"id":"HARV-06_crystal_cluster","path":"..."},{"id":"HARV-07_celestial_starstone","path":"..."},{"id":"HARV-08_bamboo_grove","path":"..."},{"id":"ISL-06_floating_islet","path":"..."},{"id":"HARV-04_clay_bank","path":"..."}]

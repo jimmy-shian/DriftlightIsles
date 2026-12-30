@@ -1,0 +1,2 @@
+# Godot 匯入中繼檔由 Godot 以 LF 寫入，統一以 LF 儲存與檢出，避免行尾反覆漂移
+*.import text eol=lf

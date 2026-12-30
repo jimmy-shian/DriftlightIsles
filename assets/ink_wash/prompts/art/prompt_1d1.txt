@@ -1,0 +1,33 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing windows/orange rim light, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO European red-tile roofs, NO windmills, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 1:1 square, single centered object with generous flat chroma margin on all 4 sides):
+
+1) id: "BLDG-10_cottage"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Cozy handcrafted natural meadow timber-and-thatch cottage in quiet Japanese storybook watercolor style (matches the calm spirit of the cottage icon in the attached reference, NO grass disc/island underneath). Warm hand-stacked limestone base foundation, pale warm timber posts and cream plaster-linen walls, rounded arched wooden doorway with small brass lantern hanging beside door, thick softly layered pale ochre-straw thatched gable roof with tiny stone chimney. Soft muted warm-amber glass pane windows (no intense glow bloom).
+
+2) id: "BLDG-02_curved_bridge"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Small arched wooden footbridge built from weathered warm cedar planks and slender curved timber side railings with square posts, 3/4 oblique angle showing the plank walkway cleanly.
+STRICTLY ONLY the wooden bridge itself: NO water underneath, NO stream, NO grass banks, NO stones, NO floating dirt.
+
+3) id: "BLDG-05_stone_arch"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Asymmetric handcrafted ancient limestone stone archway doorway standing upright, built of slightly irregular rounded warm-grey and cream-tan stone voussoirs with a gentle keystone and a few delicate climbing muted sage moss vines on the stones. Empty open center filled purely with flat chroma-key magenta (NO grass/door/landscape inside the arch).
+
+4) id: "BLDG-07_cobble_fence"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Rustic low curved-corner segment of hand-stacked rounded cobblestone dry-stone wall/fence with warm grey-tan mineral stones, dark mortar crevices in fine cocoa ink, and tiny soft tufts of muted sage moss resting along the top ridge (standalone wall segment, NO grass base disc).
+
+5) id: "BLDG-08_igloo"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Quiet handcrafted dome igloo made from neatly stacked pale mist-blue and frosted cream-white translucent ice blocks with a cozy low arched tunnel entrance and tiny soft rim of pale snow clinging to its bottom edge. Low-saturation watercolor ice shading, delicate ink seams between blocks (NO villagers, NO penguins, NO lantern glare, NO ground sheet extending far).
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"BLDG-10_cottage","path":"..."},{"id":"BLDG-02_curved_bridge","path":"..."},{"id":"BLDG-05_stone_arch","path":"..."},{"id":"BLDG-07_cobble_fence","path":"..."},{"id":"BLDG-08_igloo","path":"..."}]

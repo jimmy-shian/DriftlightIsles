@@ -1,0 +1,30 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath (except floating sub-island), NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "INFRA-01_home_core_console"
+Subject: Low circular carved pale-stone core chamber pedestal cradle holding a gently floating matte mist-blue and pale-gold crystal ring (serene minimal ancient mechanism, NO sci-fi screens or glowing neon beams).
+
+2) id: "INFRA-02_sub_island_waystone"
+Subject: Compact symmetric standing limestone waystone pillar with delicate carved minimal diamond-star recess (pale muted gold core inlay).
+
+3) id: "INFRA-03_arch_light_bridge_landing"
+Subject: Broad low weathered stone bridge-landing archway portal with calm flat stone apron floor (empty open arch filled cleanly with chroma magenta).
+
+4) id: "INFRA-04_rigid_bridge_and_rope_tether"
+Subject: Straight section of rigid timber-and-stone suspension sky-bridge plank walkway flanked by low rope-and-wood side posts (NO water/island underneath).
+
+5) id: "INFRA-05_celestial_body_and_platform"
+Subject: Serene storybook dual-toned sun-moon orb sphere (pale warm ivory-ochre side blending softly into cool silver mist-blue side) hovering gently above a flat carved circular stone landing terrace.
+
+6) id: "ISL-07_split_sub_island"
+Subject: Small navigable player-split floating sub-island in 3/4 oblique view: soft muted sage grassy top plateau with one tiny standing limestone waystone in center and layered tapering rocky cone underside (NO trees, NO houses).
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"INFRA-01_home_core_console","path":"..."},{"id":"INFRA-02_sub_island_waystone","path":"..."},{"id":"INFRA-03_arch_light_bridge_landing","path":"..."},{"id":"INFRA-04_rigid_bridge_and_rope_tether","path":"..."},{"id":"INFRA-05_celestial_body_and_platform","path":"..."},{"id":"ISL-07_split_sub_island","path":"..."}]

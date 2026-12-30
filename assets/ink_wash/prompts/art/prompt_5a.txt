@@ -1,0 +1,30 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "TOOL-02_fishing_rod_bobber"
+Subject: Handcrafted slender warm-wood fishing rod with delicate curved line and tiny muted terracotta-and-cream bobber float hanging gently below tip (no water rings).
+
+2) id: "INST-01_wind_flute"
+Subject: Simple serene handcrafted sage-green bamboo transverse wind flute with delicate twin pale-linen silk tassel cords (angled diagonally, standalone without stone rest).
+
+3) id: "INST-02_sky_lyre"
+Subject: Original crescent double-arc pale ivory-wood sky lyre with 7 delicate matte pale-gold strings and subtle starlight-ochre inlay motif (strictly original design).
+
+4) id: "INST-03_stone_chime"
+Subject: Serene L-shaped muted jade-grey stone chime slab hanging peacefully by soft linen cord from a compact handcrafted warm-timber stand frame (without mallet).
+
+5) id: "INST-04_flute_ground_rest"
+Subject: Small rounded weathered mossy limestone cradle rest shaped smoothly to hold a bamboo flute horizontally (empty cradle rest only).
+
+6) id: "INST-05_chime_mallet"
+Subject: Cozy handcrafted wooden chime mallet with softly wrapped pale raw-linen round striker head and small braided cotton wrist loop.
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"TOOL-02_fishing_rod_bobber","path":"..."},{"id":"INST-01_wind_flute","path":"..."},{"id":"INST-02_sky_lyre","path":"..."},{"id":"INST-03_stone_chime","path":"..."},{"id":"INST-04_flute_ground_rest","path":"..."},{"id":"INST-05_chime_mallet","path":"..."}]

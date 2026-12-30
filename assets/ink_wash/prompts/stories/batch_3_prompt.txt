@@ -1,0 +1,28 @@
+Using only your image generation tool (do NOT run shell commands, do NOT move or copy files, do NOT read repository code), generate exactly 5 separate 16:9 landscape illustrations (wide horizontal framing, roughly 1536x864) matching the Japanese light ink-wash watercolor sketchbook style of the attached reference image (v7_1_B_ink_wash.jpg).
+
+Global art direction (Direction B, strictly consistent across all images):
+- Delicate fine dip-pen cocoa-brown ink outlines (#3D322A) with subtle hand-drawn natural variation, never thick black comic lines.
+- Low-saturation mineral watercolor flat washes and gentle wet-on-wet bleeding: sage green (#7C9274), unbleached linen cream (#E8DECE), muted terracotta (#B87A61), mist blue-teal (#72909E), pale ochre (#CFAF72), and soft cool lavender-gray shadows.
+- Subtle warm handmade cotton/washi paper grain texture across the whole image, with soft pale watercolor breathing edge near the outer corners (no hard black border, no frame box, no text margin).
+- Strictly NO AI puffy/glossy 3D render highlights, NO plastic shine, NO strong orange-gold rim lighting, NO neon colors, NO European red-roof villages, NO windmills, NO baked text, NO letters, NO handwriting, NO watermarks, NO signatures.
+- Spirit/traveler anatomy rule (CRITICAL): every spirit/traveler is a tiny peaceful 2.2-head-tall armless silhouette wearing a distinct draped cloth hood fold over the head (visible hood rim and cape seam so it never looks like a plain chess pawn), simple round face with two tiny dark dot eyes and optional short calm line mouth, a bell-shaped cloak with subtle leaf trim, and a thin pale-gold floating halo. Strictly NO arms, NO hands, NO fingers, NO mittens, NO protruding sleeves. Place cups, tools, instruments, ropes, or papers resting quietly on tables, stones, or grass beside them.
+
+Generate these 5 images one by one:
+
+1. id: "v02_h06"
+Quiet misty afternoon lakeshore on a floating water island looking toward pale horizon reflections and tiny distant floating islets. In the left foreground, ONE tiny armless hooded spirit traveler (distinct draped hood fold, bell cloak, thin gold halo, strictly NO arms/hands/sleeves) sits still facing the calm mist-teal water. Beside the traveler on a low flat rock rest a small tied linen bundle of neatly stacked blank papers and a humble patched terracotta vessel. Serene open space and gentle fading stillness.
+
+2. id: "v02_p01"
+Dramatic peaceful view beneath the overhanging rocky underside of a floating home island looking down and outward into bright pale cloud sky. A graceful translucent mist-teal waterfall cascades down mossy rock strata, dangling vines, and drifting soft water mist. Gliding peacefully across the left air current is ONE tiny armless hooded spirit traveler with an open bell-shaped cloak flared out like soft linen wings (thin gold halo, strictly NO arms/hands/sleeves/fingers).
+
+3. id: "v02_p02"
+Serene wide mirror-still shallow pond on a floating grassy home island reflecting pale morning sky, soft distant clouds, and low sage grass ridges. On the near left mossy shore sits ONE tiny armless hooded spirit traveler (distinct draped linen hood, bell cloak, thin gold halo, tiny dot eyes, strictly NO arms/hands/sleeves). Across the soft grass on the right rests one small fluffy cream-wool low-poly-inspired storybook sheep with tiny warm glowing golden dot eyes.
+
+4. id: "v02_l01"
+Soft rainy mist inside a mossy forest clearing along a curved stone water channel with tiny sprouts and ferns. TWO tiny armless hooded spirit travelers (sage and linen draped hoods, bell cloaks, thin gold halos, dot eyes, strictly NO arms/hands/sleeves) stand peacefully over scattered tiny tan seeds on damp mossy soil; one oversized curved broadleaf rests gently atop a spirit's hood like a leaf hat, beside a small terracotta bowl sitting on the grass. Gentle thin diagonal rain lines.
+
+5. id: "v02_l02"
+Warm shaded afternoon gathering beneath a massive ancient mossy forest tree trunk and lush dappled canopy. Three tiny armless hooded spirit travelers (linen, sage, and pale-ochre draped hoods, thin gold halos, strictly NO arms/hands/sleeves) sit quietly on mossy rocks around ONE hilariously oversized thick handmade terracotta vessel sitting in the center (larger than a traveler) with tiny normal clay cups resting politely beside it on the grass and low stone slab.
+
+After all 5 images finish generating, output ONLY a valid JSON array (no markdown fences, no commentary) with each entry matching the exact id and the generated image file path:
+[{"id":"v02_h06","path":"..."},{"id":"v02_p01","path":"..."},{"id":"v02_p02","path":"..."},{"id":"v02_l01","path":"..."},{"id":"v02_l02","path":"..."}]

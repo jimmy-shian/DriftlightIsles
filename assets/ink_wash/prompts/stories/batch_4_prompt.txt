@@ -1,0 +1,28 @@
+Using only your image generation tool (do NOT run shell commands, do NOT move or copy files, do NOT read repository code), generate exactly 5 separate 16:9 landscape illustrations (wide horizontal framing, roughly 1536x864) matching the Japanese light ink-wash watercolor sketchbook style of the attached reference image (v7_1_B_ink_wash.jpg).
+
+Global art direction (Direction B, strictly consistent across all images):
+- Delicate fine dip-pen cocoa-brown ink outlines (#3D322A) with subtle hand-drawn natural variation, never thick black comic lines.
+- Low-saturation mineral watercolor flat washes and gentle wet-on-wet bleeding: sage green (#7C9274), unbleached linen cream (#E8DECE), muted terracotta (#B87A61), mist blue-teal (#72909E), pale ochre (#CFAF72), and soft cool lavender-gray shadows.
+- Subtle warm handmade cotton/washi paper grain texture across the whole image, with soft pale watercolor breathing edge near the outer corners (no hard black border, no frame box, no text margin).
+- Strictly NO AI puffy/glossy 3D render highlights, NO plastic shine, NO strong orange-gold rim lighting, NO neon colors, NO European red-roof villages, NO windmills, NO baked text, NO letters, NO handwriting, NO watermarks, NO signatures.
+- Spirit/traveler anatomy rule (CRITICAL): every spirit/traveler is a tiny peaceful 2.2-head-tall armless silhouette wearing a distinct draped cloth hood fold over the head (visible hood rim and cape seam so it never looks like a plain chess pawn), simple round face with two tiny dark dot eyes and optional short calm line mouth, a bell-shaped cloak with subtle leaf trim, and a thin pale-gold floating halo. Strictly NO arms, NO hands, NO fingers, NO mittens, NO protruding sleeves. Place cups, tools, instruments, ropes, or papers resting quietly on tables, stones, or grass beside them.
+
+Generate these 5 images one by one:
+
+1. id: "v02_l03"
+Soft dappled afternoon beneath an ancient spreading mossy forest tree with gentle wind ribbons and drifting sage leaves. TWO tiny armless hooded spirit travelers (distinct draped hoods, bell cloaks, thin gold halos, dot eyes, strictly NO arms/hands/sleeves) sit peacefully side by side on mossy roots; resting on the moss directly in front of them are a simple bamboo flute and a small wooden crescent harp (zero hands touching them). A third tiny spirit lounges quietly further back against a sunlit stone.
+
+2. id: "v02_l04"
+Calm sunken mossy stone courtyard submerged along the clear shallow edge of a water island, stone steps leading gently into mist-teal water with ancient low stone pillars and swimming tiny pale fish. On a weathered mossy stone bench sits ONE tiny armless hooded spirit traveler (distinct draped hood, thin gold halo, strictly NO arms/hands/sleeves) beside an open sketchbook resting on the bench showing tiny sketched fish silhouettes (zero text). Another tiny spirit approaches quietly along the distant stone path.
+
+3. id: "v02_l05"
+Tranquil sunlit shallow courtyard pool on a floating water island spanned by a weathered mossy stone arch bridge and ringed by low flat stone benches. Four tiny armless hooded spirit travelers (distinct linen and mist-blue draped hoods, thin gold halos, strictly NO arms/hands/sleeves) sit spaced apart around the curved water edge, with one small spirit seated farther across the arch bridge. Small bamboo flutes and a simple sheet of faint wave-and-dot sketch notes rest beside them on the stones.
+
+4. id: "v02_l06"
+Peaceful stone terrace overlooking a calm mist-teal floating-island lake beneath pale clouds and distant tiny islets. Five tiny armless hooded spirit travelers (distinct draped linen/mist-blue/sage hoods, thin gold halos, strictly NO arms/hands/sleeves) arrange themselves casually in a semicircle on low stone blocks and mossy stone steps all facing the shimmering water, with small sketchpads showing tiny simple landscape line doodles resting beside them (zero letters or text).
+
+5. id: "v02_l07"
+Breezy water-island shore framing a weathered mossy stone arch standing beside pale lakeside reeds and mist-teal water. Hanging gracefully from the top of the stone arch are delicate handmade woven reed wind chimes and simple dried grass ornaments swaying gently in pale wind ribbons. On the stone bench to the right sits ONE tiny armless hooded spirit traveler (distinct draped hood, bell cloak, thin gold halo, strictly NO arms/hands/sleeves) calmly listening to the breeze.
+
+After all 5 images finish generating, output ONLY a valid JSON array (no markdown fences, no commentary) with each entry matching the exact id and the generated image file path:
+[{"id":"v02_l03","path":"..."},{"id":"v02_l04","path":"..."},{"id":"v02_l05","path":"..."},{"id":"v02_l06","path":"..."},{"id":"v02_l07","path":"..."}]

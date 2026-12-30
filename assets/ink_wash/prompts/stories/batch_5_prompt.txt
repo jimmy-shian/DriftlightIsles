@@ -1,0 +1,28 @@
+Using only your image generation tool (do NOT run shell commands, do NOT move or copy files, do NOT read repository code), generate exactly 5 separate 16:9 landscape illustrations (wide horizontal framing, roughly 1536x864) matching the Japanese light ink-wash watercolor sketchbook style of the attached reference image (v7_1_B_ink_wash.jpg).
+
+Global art direction (Direction B, strictly consistent across all images):
+- Delicate fine dip-pen cocoa-brown ink outlines (#3D322A) with subtle hand-drawn natural variation, never thick black comic lines.
+- Low-saturation mineral watercolor flat washes and gentle wet-on-wet bleeding: sage green (#7C9274), unbleached linen cream (#E8DECE), muted terracotta (#B87A61), mist blue-teal (#72909E), pale ochre (#CFAF72), and soft cool lavender-gray shadows.
+- Subtle warm handmade cotton/washi paper grain texture across the whole image, with soft pale watercolor breathing edge near the outer corners (no hard black border, no frame box, no text margin).
+- Strictly NO AI puffy/glossy 3D render highlights, NO plastic shine, NO strong orange-gold rim lighting, NO neon colors, NO European red-roof villages, NO windmills, NO baked text, NO letters, NO handwriting, NO watermarks, NO signatures.
+- Spirit/traveler anatomy rule (CRITICAL): every spirit/traveler is a tiny peaceful 2.2-head-tall armless silhouette wearing a distinct draped cloth hood fold over the head (visible hood rim and cape seam so it never looks like a plain chess pawn), simple round face with two tiny dark dot eyes and optional short calm line mouth, a bell-shaped cloak with subtle leaf trim, and a thin pale-gold floating halo. Strictly NO arms, NO hands, NO fingers, NO mittens, NO protruding sleeves. Place cups, tools, instruments, ropes, or papers resting quietly on tables, stones, or grass beside them.
+
+Generate these 5 images one by one:
+
+1. id: "v02_l08"
+Quiet reed-lined lake edge on a floating water island under pale clouds and distant tiny floating islets. A weathered pale curved piece of driftwood rests along the grassy bank surrounded by several mismatched small terracotta flower pots holding soft tiny white starlight blossoms and sage ferns. Nearby stand TWO tiny armless hooded spirit travelers (distinct draped hoods, thin gold halos, strictly NO arms/hands/sleeves) calmly admiring the little lakeside flower arrangement.
+
+2. id: "v02_l09"
+Serene mossy flat stone slab near the lakeshore reeds of a floating water island. Laid neatly side by side across the broad pale stone are three hand-braided uneven sage-and-linen reed ropes of slightly different knot spacings, plus a fourth coiled rope beside a pile of fresh cut reeds. Nearby stand TWO tiny armless hooded spirit travelers (distinct draped hoods, thin gold halos, strictly NO arms/hands/sleeves) looking down quietly at the braided ropes.
+
+3. id: "v02_l10"
+Shallow clear shoreline of a floating water island with weathered mossy stone steps and broad layered limestone rocks beside mist-teal ripples. On a flat shore boulder lie two tiny charcoal-sketched stone tablets/papers showing two rows of simple tiny fish silhouettes and small drawn directional arrows (zero letters or text). Swimming gently right below in clear teal water are tiny pale silver fish. TWO tiny armless hooded spirit travelers (distinct draped hoods, thin gold halos, strictly NO arms/hands/sleeves) sit quietly watching.
+
+4. id: "v02_l11"
+Peaceful lakeside clearing on a floating water island with tall reeds, small pebbles, and shimmering mist-teal water reflecting pale clouds. Resting prominently on a flat sunlit mossy stone slab in the foreground is ONE small hand-carved round river stone intricately etched with gentle layered concentric flowing wave lines. Sitting calmly nearby on the grass is ONE tiny armless hooded spirit traveler (distinct draped hood, thin gold halo, strictly NO arms/hands/sleeves) admiring the carved stone beside the rippling lake.
+
+5. id: "v02_l12"
+Open high-altitude stone lookout ledge overlooking a vast drifting pale blue-and-ochre cloud sea. Three tiny armless hooded spirit travelers (distinct linen, mist-blue, and ochre draped hoods, thin gold halos, strictly NO arms/hands/sleeves) sit side by side along the stone edge. Propped or laid flat right beside each spirit on the stone ledge is one handmade sketch sheet: one shows a long fish-shaped cloud, one an inverted mountain cloud, and one a playful looping swirl of pencil lines (zero letters or text). A small drifting cloud floats ahead.
+
+After all 5 images finish generating, output ONLY a valid JSON array (no markdown fences, no commentary) with each entry matching the exact id and the generated image file path:
+[{"id":"v02_l08","path":"..."},{"id":"v02_l09","path":"..."},{"id":"v02_l10","path":"..."},{"id":"v02_l11","path":"..."},{"id":"v02_l12","path":"..."}]

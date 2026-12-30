@@ -1,0 +1,9 @@
+{
+	"pack_id": "driftlight_canon",
+	"schema_version": 1,
+	"content_version": "1.0.0",
+	"title": "群島的日子",
+	"order": 10,
+	"dependencies": [],
+	"provided_event_ids": []
+}

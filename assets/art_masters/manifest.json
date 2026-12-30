@@ -1,0 +1,17 @@
+{
+  "built_at": "2026-11-25T20:07:43",
+  "target": "mobile",
+  "icon_master_px": 512,
+  "icon_game_px": 256,
+  "story_master_px": [
+    1376,
+    768
+  ],
+  "story_game_px": [
+    640,
+    360
+  ],
+  "icons_count": 108,
+  "stories_count": 35,
+  "missing": []
+}

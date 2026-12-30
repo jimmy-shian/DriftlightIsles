@@ -1,0 +1,41 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy look, NO puffy volume highlights, NO bright orange-gold rim light, NO pure black (#000000) outlines, NO baked long cast ground shadows, NO text/labels/watermarks, NO frames/UI.
+- STRICTLY NO European red-roof villages, NO windmills, NO cottages, NO trees, NO characters, NO settlements.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 4 separate high-resolution images sequentially (all floating islands in 3/4 oblique top-down view ~32 degrees, centered with generous solid flat chroma margin on all 4 sides, tapering rocky underside):
+
+1) id: "ISL-02_forest_base"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Bare misty forest floating island base terrain (no trees yet).
+Features: Rolling mossy muted sage-green twin grassy hills, soft layered earthy-ochre and warm grey floating rock underside, a gentle winding shallow stone-lined stream channel carved across the middle with calm pale mist-blue water, soft patches of mossy dirt clearing.
+STRICTLY BARE TERRAIN: NO trees, NO bushes, NO flowers, NO buildings, NO bridges, NO characters, NO animals.
+
+2) id: "ISL-03_water_base"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Bare azure-lake floating island base terrain.
+Features: Wide serene shallow mirror lake in muted mist-teal and pale slate-blue (#72909E) occupying the central basin, soft pale limestone submerged ancient courtyard steps and worn stone flagstone rings peeking gently under clear shallow water, grassy sage shoreline terraces curving around the rim, smooth pale grey-tan cliff underside.
+STRICTLY BARE TERRAIN: NO reeds, NO lily pads, NO trees, NO buildings, NO bridges, NO boats, NO fish, NO characters.
+
+3) id: "ISL-04_sky_base"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Bare high-altitude relic floating island base terrain.
+Features: Tiered pale ochre-ivory (#E8DECE, #CFAF72) sandstone cliff ridges and wind-swept grassy ledges, subtle smooth weathered stone observation terrace inlaid flush on the upper plateau, low broken mossy limestone pillar stumps hinting at ancient ruin terrace (subtle and serene, NOT grand temple), airy pale sculpted rock underside.
+STRICTLY BARE TERRAIN: NO trees, NO windmills, NO cottages, NO glowing magic rings, NO bridges, NO characters.
+
+4) id: "ISL-05_cold_base"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Bare frost-peak snow floating island base terrain (strictly uninhabited wilderness per canon).
+Features: Layered coffee-grey and cool slate faceted rock ridges dusted with soft pale cream-white watercolor snowdrifts, ONE calm pale ice-blue shallow melt pond with thin frosted rim, ONE quiet dark slate arched natural rock-and-ice cave opening embedded in the cliffside (natural cave, NOT manmade door), softly jagged frosty underside.
+STRICTLY NO village, NO cabin, NO igloo, NO chimney, NO fence, NO lanterns, NO trees, NO characters, NO animals.
+
+When all 4 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"ISL-02_forest_base","path":"..."},{"id":"ISL-03_water_base","path":"..."},{"id":"ISL-04_sky_base","path":"..."},{"id":"ISL-05_cold_base","path":"..."}]

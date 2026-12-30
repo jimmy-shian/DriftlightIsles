@@ -1,0 +1,23 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES:
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/glossy plastic look, NO pure black outlines, NO baked cast ground shadows, NO frames/borders/boxes/circles behind icons, NO text/labels/numbers, NO grid lines.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 1 high-resolution image:
+
+id: "tool_icons_sheet_3x2"
+Aspect ratio: 3:2 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB) covering the entire canvas with generous WIDE empty magenta gaps between every icon (3 columns x 2 rows, strictly invisible grid with NO drawn lines or boxes).
+Six standalone centered hand-painted tool icons, identical visual weight and balanced scale:
+- Top-left: EXPLORE — small graceful brass-and-cream pocket compass with delicate four-point needle and tiny leather hanging ring.
+- Top-center: DIG — cozy small wooden-handled hand trowel / curved digging spade with weathered pale slate blade.
+- Top-right: FILL — small rustic muted terracotta soil watering scoop / stacked smooth clay-and-earth mound with tiny trowel.
+- Bottom-left: BUILD — simple handcrafted warm-wood carpenter mallet resting diagonally beside a neat tiny stone corner block.
+- Bottom-center: FISH — slender curved warm-wood fishing rod with delicate fine curved line and tiny terracotta-and-cream round bobber float.
+- Bottom-right: FROST — delicate hand-drawn geometric pale mist-blue and ivory six-pointed ice crystal star with tiny frost diamond facets.
+
+When generated, output ONLY a valid JSON array with exact generated file path, nothing else:
+[{"id":"tool_icons_sheet_3x2","path":"..."}]

@@ -1,0 +1,33 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO European red-tile roofs, NO windmills, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 7 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "BLDG-01_irregular_plank"
+Subject: Handcrafted irregular long timber plank board piece in 3/4 view, weathered warm cedar wood with organic gently curved edges and fine cocoa-ink grain.
+
+2) id: "BLDG-03_rough_stone_slab"
+Subject: Hand-shaped rounded rough limestone floor slab piece in warm grey-tan mineral wash with tiny hairline ink fissures and subtle moss speck.
+
+3) id: "BLDG-06_thatch_roof"
+Subject: Cozy standalone pitched double-slope pale ochre-straw thatched roof piece with wooden gable ridge beam (roof structure only, floating cleanly).
+
+4) id: "BLDG-09_flight_stone"
+Subject: Quiet floating anchor flight-stone piece: warm grey six-claw stone cradle clasping a pale mist-blue and ochre double-pointed crystal with tiny thin matte brass floating ring (NO engine/propeller/neon glare).
+
+5) id: "BLDG-11_moss_stone_cottage"
+Subject: Cozy moss-stone cottage template: rounded cobblestone walls, asymmetric stone arch doorway, thick sage-moss-dusted pale ochre thatched roof (NO grass disc, NO European red roof).
+
+6) id: "BLDG-12_thatch_pavilion"
+Subject: Open four-post handcrafted timber garden pavilion topped with soft thick pale ochre thatch gable roof (open airy interior, NO furniture/grass disc).
+
+7) id: "BLDG-13_cliff_terrace"
+Subject: Floating cliffside stone observation terrace platform with curved warm wooden railings on two sides and a glowing muted mist-blue flight crystal nestled underneath the tapered stone base.
+
+When all 7 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"BLDG-01_irregular_plank","path":"..."},{"id":"BLDG-03_rough_stone_slab","path":"..."},{"id":"BLDG-06_thatch_roof","path":"..."},{"id":"BLDG-09_flight_stone","path":"..."},{"id":"BLDG-11_moss_stone_cottage","path":"..."},{"id":"BLDG-12_thatch_pavilion","path":"..."},{"id":"BLDG-13_cliff_terrace","path":"..."}]

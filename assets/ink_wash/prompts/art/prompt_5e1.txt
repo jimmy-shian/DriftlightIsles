@@ -1,0 +1,27 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO readable text/letters/runes, NO cold island village/huts/stoves (D-018), NO frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "NARR-01_lan_xu_cloud_notebook"
+Subject: Hand-bound open linen sketchbook journal resting flat in 3/4 view with faint minimal pencil cloud swirl doodles on blank cream pages (STRICTLY NO readable text).
+
+2) id: "NARR-02_shore_fish_etching"
+Subject: Smooth flat rounded pale shoreline stone lightly etched with minimal horizontal water-level tick lines and two tiny abstract fish line carvings (NO readable text).
+
+3) id: "NARR-04_mu_ling_leaf_pottery"
+Subject: Rustic handmade pair of muted terracotta and raw-linen ceramic jars with subtle pressed botanical leaf-vein imprints (one small cup tucked beside).
+
+4) id: "NARR-05_cold_explorer_cairn"
+Subject: Quiet temporary stack of balanced weathered grey-blue frost rocks topped with one tiny pale mist-blue ice pebble (strictly natural cairn per D-018, NO house, NO stove, NO lantern).
+
+5) id: "NARR-06_story_cold_ancient_trace"
+Subject: Weathered cool-grey slate rock relief fragment bearing one quiet ambiguous curved fossilized ridge silhouette (abstract giant arch trace, NOT recognizable dinosaur bones or skull).
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"NARR-01_lan_xu_cloud_notebook","path":"..."},{"id":"NARR-02_shore_fish_etching","path":"..."},{"id":"NARR-04_mu_ling_leaf_pottery","path":"..."},{"id":"NARR-05_cold_explorer_cairn","path":"..."},{"id":"NARR-06_story_cold_ancient_trace","path":"..."}]

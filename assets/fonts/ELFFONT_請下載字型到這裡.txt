@@ -1,0 +1,15 @@
+這裡要放兩個字型檔，倉庫沒有附上：
+
+  elffont-rock.otf（精靈文・岩）
+  elffont-fern.otf（精靈文・蕨）
+
+下載位置：
+  https://github.com/justfont/Elffont/tree/HEAD/fonts
+
+放置位置：
+  assets/fonts/elffont-rock.otf
+  assets/fonts/elffont-fern.otf
+
+請保留原檔名，不要修改字型檔。
+為什麼沒附上：版權方 justfont 要求不要單獨提供字型檔下載。
+目前的遊戲沒有用到這兩個字型，不下載也能開啟與執行。

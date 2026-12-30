@@ -1,0 +1,30 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO dirt mounds or grass discs under bases, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered plant on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "FLORA-02_moss_fern"
+Subject: Lush low cluster of muted sage moss-fern fronds curving gently outward in a storybook rosette, tiny delicate ink leaflet strokes.
+
+2) id: "FLORA-03_golden_wheat"
+Subject: Neat mature sheaf/clump of gentle golden-ochre wheat stalks (#CFAF72) gently bowing at top with soft warm mineral wash.
+
+3) id: "FLORA-04_shore_reed"
+Subject: Tall slender cluster of riverside shoreline reeds in muted sage-olive with two velvety cocoa-brown cattail heads.
+
+4) id: "FLORA-05_cloud_feather_grass"
+Subject: Airy swaying clump of delicate high-altitude cloud-feather grass with soft pale ivory-gold plumed feather tips.
+
+5) id: "FLORA-06_frost_leaf_herb"
+Subject: Compact low rosette herb with frosty pale mist-blue-sage velvety leaves dusted lightly with cream rim highlights.
+
+6) id: "FLORA-07_breeze_sapling"
+Subject: Small charming young breeze fruit sapling tree with slender curved warm-brown stem, rounded soft sage leaf crown, and 3 tiny muted terracotta wild berries.
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FLORA-02_moss_fern","path":"..."},{"id":"FLORA-03_golden_wheat","path":"..."},{"id":"FLORA-04_shore_reed","path":"..."},{"id":"FLORA-05_cloud_feather_grass","path":"..."},{"id":"FLORA-06_frost_leaf_herb","path":"..."},{"id":"FLORA-07_breeze_sapling","path":"..."}]

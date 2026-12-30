@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "memories": [
+    {
+      "memory_id": "story.chen_shu.channel",
+      "poi_id": "poi.forest.stream",
+      "island_id": "forest",
+      "title": "兩次水聲之間",
+      "action_label": "聆聽記憶",
+      "character_name": "澄樹",
+      "character_home_island_id": "water",
+      "cultural_note": "源自水域島的水流觀察者，曾沿森林石渠逐日描下水線",
+      "approved_quote": "水會離開，但石頭會替它記得。",
+      "source_author_text": "澄樹有個習慣，每天清晨都會沿著森林石渠走上一遍，用手指輕輕觸碰石壁上的水痕。有人笑他，溪水每天都在流，何必記得那麼仔細？\n他只是笑著回答：「因為沒有兩天的水，是完全一樣的呀。」\n後來，石渠漸漸乾涸。他仍然每天前來，擦去落葉，仔細描下最後一道水線。\n他並不是在等待奇蹟，只是希望有一天，當水聲再次響起時，會有人知道這條溪流曾經多麼美麗。",
+      "unique_item_ref": "",
+      "presentation_seen_is_world_state": false,
+      "anchor": [
+        -18.06,
+        2.34,
+        18
+      ]
+    },
+    {
+      "memory_id": "story.chen_shu.shore_echo",
+      "poi_id": "poi.water.carved_stone",
+      "island_id": "water",
+      "title": "水落石出的記號",
+      "action_label": "觀察刻石",
+      "character_name": "",
+      "character_home_island_id": "",
+      "cultural_note": "水域島居民把水位與小魚的刻痕留在淺灘的石頭上。",
+      "approved_quote": "",
+      "source_author_text": "石上的細線一層疊著一層。俯身細看，線旁還留著一尾小魚的輪廓。",
+      "unique_item_ref": "",
+      "presentation_seen_is_world_state": false,
+      "anchor": [
+        35,
+        -0.85,
+        15.7
+      ]
+    },
+    {
+      "memory_id": "story.mu_ling.leaves",
+      "poi_id": "poi.forest.great_tree",
+      "island_id": "forest",
+      "title": "葉子沒有印錯",
+      "action_label": "觀察陶作",
+      "character_name": "木鈴",
+      "character_home_island_id": "forest",
+      "cultural_note": "巨樹旁的陶罐是森林居民日常使用的地方陶作。",
+      "approved_quote": "哎呀！這不叫做壞了，這叫做獨一無二！",
+      "source_author_text": "木鈴是森林裡出了名的麻煩工藝者。她做的陶杯不是歪了一邊，就是長出奇怪的把手，連燒製的陶碗都經常出現意想不到的花紋。\n某個午後，她突發奇想，想把整片森林的植物形狀都印在陶器上。結果風一吹，滿桌葉子亂飛，一片巨大的樹葉恰好黏在尚未乾燥的陶罐上。\n她氣得跳腳，正想把葉子撕下來，卻發現那道意外留下的葉脈，比自己精心雕刻的花紋還要漂亮。\n從那天起，她乾脆不再追求整齊的圖案，而是讓每件陶器都有不同的驚喜。\n只是她始終不肯承認，自己最得意的作品，其實是被風吹出來的。",
+      "unique_item_ref": "",
+      "presentation_seen_is_world_state": false,
+      "anchor": [
+        10.4,
+        18.1,
+        -10.25
+      ]
+    },
+    {
+      "memory_id": "story.lan_xu.clouds",
+      "poi_id": "poi.sky.observatory",
+      "island_id": "sky",
+      "title": "雲沒有答應每天同一個模樣",
+      "action_label": "翻閱筆記",
+      "character_name": "嵐序",
+      "character_home_island_id": "sky",
+      "cultural_note": "觀測石臺上留著嵐序的手繪筆記，紙頁記下雲海和穿過雲隙的夕光。",
+      "approved_quote": "噓，別出聲！天空正準備說悄悄話呢。",
+      "source_author_text": "嵐序是個有些神祕、想像力豐富的觀測者。他相信天空藏著許多不願輕易告訴人們的秘密。\n每當雲海湧動，他總會帶著筆記來到高處的石臺，替那些奇形怪狀的雲取名字。\n像是「迷路的巨鯨」、「打瞌睡的山神」，還有他最喜歡的「偷走星星的白狐狸」。\n有一天傍晚，他發現雲海中出現一道細長的缺口，夕陽恰好從中穿過，將遠方的山脊染成金色。\n他立刻在筆記上畫下那道光，還興奮地寫著：「找到天空偷偷藏起來的門了！」\n隔天，他邀請幾位居民前來尋找那扇門，卻怎麼也找不到。\n有人笑他又在胡思亂想，他卻一本正經地回答：\n「秘密如果每天都看得見，那還叫秘密嗎？」\n後來，人們在觀測臺發現了他留下的筆記。裡面沒有什麼驚天動地的發現，卻畫滿了數百幅千奇百怪的雲朵。\n而在最後一頁，他寫著：\n「如果有一天，你也看見天空裡奇怪的東西，記得替它取個好名字。說不定，我們看見的是同一個秘密。」",
+      "unique_item_ref": "item.lan_xu.cloud_notebook",
+      "presentation_seen_is_world_state": false,
+      "anchor": [
+        2,
+        19.32,
+        -7
+      ]
+    },
+    {
+      "memory_id": "story.cold.ancient_trace",
+      "poi_id": "poi.cold.ancient_trace",
+      "island_id": "cold",
+      "title": "岩層裡的遠古輪廓",
+      "action_label": "觀察岩痕",
+      "character_name": "",
+      "character_home_island_id": "",
+      "cultural_note": "咖啡灰的岩層間，有一道像足跡的淺痕。",
+      "approved_quote": "",
+      "source_author_text": "很久以前，大地曾有劇烈的變化。岩層留下模糊的輪廓，提醒旅人珍惜眼前每一個活著的身影。",
+      "unique_item_ref": "",
+      "presentation_seen_is_world_state": false,
+      "anchor": [
+        -8.6,
+        5.4,
+        29.7
+      ]
+    }
+  ],
+  "world_summary": {
+    "title": "聽見群島的日子",
+    "theme": "珍惜大自然、珍惜自由、珍惜資源",
+    "sections": [
+      {
+        "title": "序言",
+        "text": "風把旅人帶到群島。每一座島都可以慢慢走，每一段路都可以由自己選。",
+        "requires": []
+      },
+      {
+        "title": "兩次水聲之間",
+        "text": "澄樹沿著石渠走過，把水曾到過的地方留在石上。",
+        "requires": [
+          "story.chen_shu.channel"
+        ]
+      },
+      {
+        "title": "水落石出的記號",
+        "text": "水退後，小魚還留在石頭上，陪著一道又一道水線。",
+        "requires": [
+          "story.chen_shu.shore_echo"
+        ]
+      },
+      {
+        "title": "葉子沒有印錯",
+        "text": "風把一片葉子送到陶罐上，木鈴便留下了那道葉脈。",
+        "requires": [
+          "story.mu_ling.leaves"
+        ]
+      },
+      {
+        "title": "雲沒有答應每天同一個模樣",
+        "text": "嵐序把雲畫進筆記。隔天雲又換了模樣，旅人也可以替它取個名字。",
+        "requires": [
+          "story.lan_xu.clouds"
+        ]
+      },
+      {
+        "title": "岩層裡的遠古輪廓",
+        "text": "群島的岩層留著很久以前的痕跡。旅人停下腳步，看看今天仍伴著風生長的生命。",
+        "requires": [
+          "story.cold.ancient_trace"
+        ]
+      },
+      {
+        "title": "開放式尾聲",
+        "text": "下一回想去哪裡，由旅人決定。風還會吹，路也會在腳下繼續。",
+        "requires": [
+          "story.chen_shu.channel",
+          "story.chen_shu.shore_echo",
+          "story.mu_ling.leaves",
+          "story.lan_xu.clouds",
+          "story.cold.ancient_trace"
+        ]
+      }
+    ]
+  }
+}

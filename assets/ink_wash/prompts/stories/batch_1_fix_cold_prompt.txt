@@ -1,0 +1,13 @@
+Using only your image generation tool (do NOT run shell commands, do NOT move or copy files, do NOT read repository code), generate exactly 1 horizontal 16:9 landscape illustration (roughly 1536x864) matching the Japanese light ink-wash watercolor sketchbook style of the attached reference image (v7_1_B_ink_wash.jpg).
+
+Global art direction (Direction B):
+- Delicate fine dip-pen cocoa-brown ink outlines (#3D322A) with subtle hand-drawn natural variation, never thick black comic lines.
+- Low-saturation mineral watercolor washes: cool mist blue-gray (#72909E), muted slate-brown rock, snow linen (#E8DECE), soft sage moss (#7C9274), and very faint pale ochre (#CFAF72).
+- Subtle warm handmade cotton/washi paper grain texture across the whole image, with soft watercolor breathing edge near the outer corners (no hard black border, no frame, no text, no letters, no signatures).
+- Strictly NO AI glossy 3D render highlights, NO orange-gold rim lighting, NO igloos, NO houses, NO huts, NO villages, NO smoke, NO campfires.
+
+id: "d017_cold_ancient_trace"
+Quiet windswept cliff ledge on a cold snow-dusted floating island high above a vast pale cloud sea with two tiny distant floating snow islets. A towering stratified slate-gray and muted coffee-brown rock wall rises beside a calm frosted shallow melt-pool. Embedded quietly in the middle pale-brown rock stratum is ONE single, large, very faint, heavily weathered abstract shallow hollow loosely reminiscent of an ancient giant creature's broad resting track or fossilized three-lobed rounded depression (geological, soft, ambiguous, blurry rock erosion). STRICTLY NO human footprints, NO bare feet, NO five toes, NO cartoon paw prints, NO dinosaur skeletons, NO row of footprints marching up the wall. Near the pool edge stands ONE tiny armless hooded spirit traveler in peaceful 3/4 rear view wearing a distinct draped linen hood fold over the head, a smooth bell-shaped cloak with subtle leaf hem embroidery, and a thin pale-gold floating halo (strictly NO arms, NO hands, NO sleeves) quietly gazing toward the ancient rock stratum while sparse soft snowflakes drift through pale cool mist.
+
+After the image finishes generating, output ONLY a valid JSON array (no markdown fences, no commentary):
+[{"id":"d017_cold_ancient_trace","path":"..."}]

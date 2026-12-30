@@ -1,0 +1,24 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/UI frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 4 separate high-resolution images sequentially (each 1:1 square, single centered piece of cozy handcrafted furniture on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "FURN-07_rug"
+Subject: Flat woven oval-rectangular botanical linen floor rug in 3/4 oblique perspective, muted terracotta (#B87A61) and raw linen cream (#E8DECE) geometric stripes with soft braided fringe ends.
+
+2) id: "FURN-09_drawer_chest"
+Subject: Compact handcrafted warm cedar wooden drawer chest (3 smooth stacked drawers with tiny matte brass round knobs and gentle cocoa ink wood grain).
+
+3) id: "FURN-10_wardrobe"
+Subject: Tall quiet handcrafted warm dark-walnut wooden cottage wardrobe with softly arched double paneled doors and tiny matte brass ring pulls.
+
+4) id: "FURN-11_oven"
+Subject: Cozy handcrafted rounded pale-stone and warm terracotta clay hearth bread oven with low arched opening showing gentle faint ember warmth inside (NO blazing fire bloom) and short tapered clay chimney.
+
+When all 4 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FURN-07_rug","path":"..."},{"id":"FURN-09_drawer_chest","path":"..."},{"id":"FURN-10_wardrobe","path":"..."},{"id":"FURN-11_oven","path":"..."}]

@@ -1,0 +1,9 @@
+{
+	"pack_id": "driftlight_v02_local",
+	"schema_version": 1,
+	"content_version": "1.0.0",
+	"title": "地方記憶",
+	"order": 30,
+	"dependencies": [],
+	"provided_event_ids": []
+}

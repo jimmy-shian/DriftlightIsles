@@ -1,0 +1,36 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 6 separate high-resolution images sequentially (each 1:1 square, single centered subject with generous solid flat chroma margin on all 4 sides):
+
+1) id: "TREE-01_focal_ancient_tree"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Grand serene ancient forest landmark tree with massive softly curving cocoa-brown roots and wide layered cloud-like canopy in muted sage and moss-olive washes (NO temple, NO lanterns, NO buildings).
+
+2) id: "TREE-03_meadow_leaning"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Graceful gently leaning meadow broadleaf tree with curved slender trunk and airy soft rounded sage-green cloud crown.
+
+3) id: "FLORA-08_meadow_grass_flowers"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Delicate tuft of soft sage meadow grass blades dotted with tiny ivory, pale lavender, and ochre-gold 5-petal wildflowers.
+
+4) id: "FLORA-09_aquatic_lily_glow_shroom"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Pair of calm pale-sage rounded waterlily pads with one soft ivory lotus blossom beside a small cluster of tiny warm-cream glowing forest mushrooms.
+
+5) id: "HARV-02_harvest_timber_tree"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Sturdy harvestable woodland timber tree with thick textured bark trunk, compact cloud-like muted olive-sage canopy, and 2 tiny pale wild berries.
+
+6) id: "HARV-03_harvest_vine_thicket"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Cozy rounded thicket of weaving ochre-brown thatch vines draped with soft heart-shaped muted sage leaves and tiny pale-gold buds.
+
+When all 6 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"TREE-01_focal_ancient_tree","path":"..."},{"id":"TREE-03_meadow_leaning","path":"..."},{"id":"FLORA-08_meadow_grass_flowers","path":"..."},{"id":"FLORA-09_aquatic_lily_glow_shroom","path":"..."},{"id":"HARV-02_harvest_timber_tree","path":"..."},{"id":"HARV-03_harvest_vine_thicket","path":"..."}]

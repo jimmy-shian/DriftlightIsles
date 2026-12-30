@@ -1,0 +1,30 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy look, NO puffy volume highlights, NO bright orange-gold rim light, NO pure black (#000000) outlines, NO baked long cast ground shadows, NO text/labels/watermarks, NO frames/UI.
+- STRICTLY NO European red-roof village houses, NO windmills, NO fences, NO settlements.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 2 separate high-resolution images sequentially:
+
+1) id: "ISL-01_home_base"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB) covering the entire background outside the island silhouette (zero gradients, zero clouds, zero fog in the background, crisp clean outer edge around the island).
+Subject: Bare floating home island base diorama in 3/4 oblique top-down view (~32 degree camera elevation), completely centered with generous magenta margin on all 4 sides.
+Features:
+- Undulating low-saturation sage-green grassy hills with soft layered ochre-brown sandstone cliffs and faceted rocky floating underside tapering softly downward, flanked by 2 tiny bare floating rock shards.
+- A calm pale mist-blue mirror pond in the middle fed by a gentle upper mossy cliff spring waterfall, overflowing along the front channel into a hanging waterfall off the lower cliff edge (subtle pale ink ripples and soft watercolor foam streaks).
+- Embedded in the north-west rocky cliff: ONE ancient quiet weathered stone chamber arch entrance (subtle warm candle-tone recess, NO door, NO cottage).
+- On the east flat grassy bank beside the pond: ONE flush circular carved pale stone rune altar pad laid flat into the grass (minimal geometric rings, NO text, NO statue).
+- STRICTLY BARE TERRAIN: NO cottages, NO wooden bridges, NO benches, NO trees, NO sakura, NO flowers, NO bushes, NO characters, NO sheep, NO European houses, NO windmills.
+
+2) id: "sky_cloud_b"
+Aspect ratio: 16:9 landscape.
+Background: Full-bleed edge-to-edge painted sky and cloud sea (NO chroma key).
+Subject: Serene Japanese watercolor ink-wash sky backdrop with layered puffy low-saturation mineral clouds in mist slate-blue (#72909E), soft washed sky-blue top fading smoothly into warm raw-linen cream (#E8DECE) horizon. Huge tranquil bank of distant rounded cloud billows along the lower half and left/right edges leaving an airy calm center for foreground floating islands. Very subtle delicate watercolor paper grain and faint cocoa-grey contour shading on cloud undersides.
+STRICTLY NO floating islands, NO birds, NO buildings, NO windmills, NO sun disk glare, NO text, NO dark ink borders.
+
+When both images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"ISL-01_home_base","path":"..."},{"id":"sky_cloud_b","path":"..."}]

@@ -1,0 +1,33 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/UI frames.
+- For creatures/spirits (D-033): ONLY tiny soft glowing warm-gold or pale-cyan round dot eyes, NO dark pupils, NO mouths.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 1:1 square, single centered subject with generous solid flat chroma margin on all 4 sides):
+
+1) id: "BLDG-04_deck"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Handcrafted elevated wooden observation deck/terrace platform built of weathered warm cedar planks on four short tapered timber corner posts with low curved horizontal wooden railings on two sides (NO grass/water underneath).
+
+2) id: "HARV-04_driftlight_crystal"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Cluster of 4 uneven translucent mist-blue and pale-gold driftlight quartz crystals growing gracefully out of a small weathered warm-grey mossy stone base (gentle watercolor mineral glow, NO neon lens flare, NO grass mound).
+
+3) id: "CREA-04_bird"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Gentle serene cloud-owl / sky bird perched peacefully in 3/4 view, plump soft cream-and-mist-grey rounded plumage tufts painted with minimal delicate cocoa-ink strokes, tiny warm-gold glowing round dot eyes ONLY, NO sharp beak slit.
+
+4) id: "CREA-05_light_spirit"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Quiet floating long-eared luminous forest spirit in 3/4 view, opaque soft raw-linen cream body (#E8DECE) with drooping gentle rounded ears and tiny muted sage leaf collar capelet (NO arms/hands, NO transparent halo blobs), tiny warm-gold glowing round dot eyes ONLY.
+
+5) id: "PROP_bobber"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Classic cozy handcrafted wooden-and-cork fishing bobber float upright in slight 3/4 view, rounded muted terracotta-red upper cap (#B87A61), raw-linen cream lower bulb (#E8DECE), thin vertical bamboo stem tip (NO water rings, NO fishing line).
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"BLDG-04_deck","path":"..."},{"id":"HARV-04_driftlight_crystal","path":"..."},{"id":"CREA-04_bird","path":"..."},{"id":"CREA-05_light_spirit","path":"..."},{"id":"PROP_bobber","path":"..."}]

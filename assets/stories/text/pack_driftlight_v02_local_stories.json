@@ -1,0 +1,1095 @@
+{
+  "pack_id": "pack.driftlight.v02.local_stories",
+  "schema_version": 1,
+  "content_version": 1,
+  "min_game_version": 1,
+  "canon_status": "APPROVED_V02",
+  "display_name": "浮光群島地方生活與旅途故事包",
+  "migration_id": "",
+  "dependencies": [],
+  "asset_refs": [
+    "res://assets/ui/story_illustrations/v02_l01.png",
+    "res://assets/ui/story_illustrations/v02_l02.png",
+    "res://assets/ui/story_illustrations/v02_l03.png",
+    "res://assets/ui/story_illustrations/v02_l04.png",
+    "res://assets/ui/story_illustrations/v02_l05.png",
+    "res://assets/ui/story_illustrations/v02_l06.png",
+    "res://assets/ui/story_illustrations/v02_l07.png",
+    "res://assets/ui/story_illustrations/v02_l08.png",
+    "res://assets/ui/story_illustrations/v02_l09.png",
+    "res://assets/ui/story_illustrations/v02_l10.png",
+    "res://assets/ui/story_illustrations/v02_l11.png",
+    "res://assets/ui/story_illustrations/v02_l12.png",
+    "res://assets/ui/story_illustrations/v02_l13.png",
+    "res://assets/ui/story_illustrations/v02_l14.png",
+    "res://assets/ui/story_illustrations/v02_l15.png",
+    "res://assets/ui/story_illustrations/v02_l16.png",
+    "res://assets/ui/story_illustrations/v02_l17.png",
+    "res://assets/ui/story_illustrations/v02_l18.png",
+    "res://assets/ui/story_illustrations/v02_l19.png",
+    "res://assets/ui/story_illustrations/v02_l20.png",
+    "res://assets/ui/story_illustrations/v02_l21.png",
+    "res://assets/ui/story_illustrations/v02_l22.png",
+    "res://assets/ui/story_illustrations/v02_p01.png",
+    "res://assets/ui/story_illustrations/v02_p02.png"
+  ],
+  "clue_refs": [
+    "clue.v02.leaf_jar",
+    "clue.v02.two_rows",
+    "clue.v02.shore_arrows",
+    "clue.v02.cloud_sketches",
+    "clue.v02.long_echo",
+    "clue.v02.waterfall_mist"
+  ],
+  "provided_event_ids": [
+    "story.v02.local.l01",
+    "story.v02.local.l02",
+    "story.v02.local.l03",
+    "story.v02.local.l04",
+    "story.v02.local.l05",
+    "story.v02.local.l06",
+    "story.v02.local.l07",
+    "story.v02.local.l08",
+    "story.v02.local.l09",
+    "story.v02.local.l10",
+    "story.v02.local.l11",
+    "story.v02.local.l12",
+    "story.v02.local.l13",
+    "story.v02.local.l14",
+    "story.v02.local.l15",
+    "story.v02.local.l16",
+    "story.v02.local.l17",
+    "story.v02.local.l18",
+    "story.v02.local.l19",
+    "story.v02.local.l20",
+    "story.v02.local.l21",
+    "story.v02.local.l22",
+    "story.v02.present.p01",
+    "story.v02.present.p02"
+  ],
+  "world_voice_lines": {
+    "explore_open": "今天的天空很開闊。你可以去任何想去的地方。",
+    "local_life": "曾經，有一些靈在這裡度過平凡的日子。",
+    "cold_proverb": "雪落在山上，水卻記得自己的道路。",
+    "gentle_closing": "世界還有很多地方可以去。"
+  },
+  "events": [
+    {
+      "event_id": "story.v02.local.l01",
+      "region_id": "region.forest",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l01"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L01",
+      "title": "借來的一片葉子",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "forest",
+      "culture_name": "森鈴",
+      "landmark_id": "poi.forest.stream",
+      "landmark_name": "溪哩糊塗",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "雨天沿著石渠借葉裝種子，結果葉子被風吹翻，撿回來的種子比出門時還多。",
+      "full_text": "溪邊有兩個靈，正忙著把剛收集的種子帶回去。途中下了雨，其中一個沒有帶容器，乾脆找了一片大葉子，把種子一顆一顆放上去。\n另一個靈看了看那片葉子，又看了看自己沉甸甸的陶碗，決定把葉子借來頂在頭上。\n他們沿石渠走了一小段路，葉子便被風吹翻，幾顆種子落到濕潤的泥土裡。兩個靈蹲在岸邊找了好久，找到的種子反而比原來帶的還多，因為連附近原本掉落的種子也一併算進去了。\n「我們出門的時候，有這麼多嗎？」\n他們數了兩次，得到兩個不同的答案，最後決定不再數，把其中一些留下，其他帶回去。\n幾天後，他們再次路過溪邊，看見原本丟落種子的地方出現小小的綠芽。至於哪些芽是他們掉的，兩個靈都說不清楚。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l01.png",
+      "text_id": "lore.v02.local.l01",
+      "text_revision": 1,
+      "anchor_local": [
+        -15.5,
+        3.1,
+        6.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l02",
+      "region_id": "region.forest",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l02"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L02",
+      "title": "今天誰的杯子最大？",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "forest",
+      "culture_name": "森鈴",
+      "landmark_id": "poi.forest.great_tree",
+      "landmark_name": "樹不樹很神",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "原本只想捏一只稍微大一點的陶杯，卻越加越多陶土，最後變成大家共用的大陶器。",
+      "full_text": "巨樹附近的幾個靈約好帶自己的陶杯一起休息。一個帶了只小杯，一個帶了寬口碗，最後趕來的那個靈，抱著一件比自己原本打算帶的杯子大了好幾倍的陶器。\n大家沉默了一會兒。\n「這是杯子？」\n「原本是。」\n他認真地解釋，自己想做個稍微大的杯子，結果每次都覺得還能再加一點陶土。等到完成時，已經沒辦法像其他靈那樣輕巧地帶著走。\n於是，他們把那件大陶器放在中央，將各自帶來的飲水倒進去，再用普通小杯分著喝。原本想炫耀自己杯子最大的靈，最後反而沒有拿到自己的專用杯。\n他看了一眼大家手中的小杯，又看了一眼大陶器。\n「下次我做小一點的。」\n下次他帶來了兩件同樣大的陶器。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l02.png",
+      "text_id": "lore.v02.local.l02",
+      "text_revision": 1,
+      "anchor_local": [
+        4.0,
+        18.4,
+        -18.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l03",
+      "region_id": "region.forest",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l03"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L03",
+      "title": "樹影下午的演奏",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "forest",
+      "culture_name": "森鈴",
+      "landmark_id": "poi.forest.great_tree",
+      "landmark_name": "樹不樹很神",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "在巨樹下試奏旋律時，兩個靈不再執著完全一致，而是改跟著風吹樹葉的節奏一起演奏。",
+      "full_text": "午後，兩個靈在巨樹下試奏同一段旋律。其中一個總是記不住最後幾個音，另一個便把節拍放得慢一些。\n每當風吹過樹冠，第一個靈便跟著葉聲改變節奏，第二個只好停下來重新開始。他們試了很多次，終於沒有再停下：不是因為每個音都一致，而是兩個靈都決定跟著樹葉的聲音演奏。\n曲子結束後，旁邊休息的靈以為這是他們排練已久的新作品。他們相互看了一眼，沒有解釋。\n隔天，同一個地方再次傳來音樂，曲子卻完全不同。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l03.png",
+      "text_id": "lore.v02.local.l03",
+      "text_revision": 1,
+      "anchor_local": [
+        23.0,
+        19.6,
+        -14.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l04",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l04"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L04",
+      "title": "今天的客人是魚",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.courtyard",
+      "landmark_name": "院地沉默",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "等待遲到的朋友時，在石座旁把游過的小魚畫進紀錄紙，朋友也替自己補上一條大魚。",
+      "full_text": "很久以前，庭院還是可以自由停留的生活空間。幾個靈經常帶著器物來此休息。有一個靈特地在石座旁留下空位，等約好的朋友來欣賞午後水光。\n朋友晚了很久才到。等待的靈看著水邊魚群來來去去，乾脆在紀錄紙上畫下看到的幾條魚。\n朋友終於趕來時，他把畫拿給對方看。\n「你看，今天比你早到的客人。」\n朋友認真數了圖上的魚，然後在紙角畫了一條比其他魚都大的魚，說自己也算在內。\n兩個靈在石座旁坐到光線漸暗。後來的紀錄沒有說他們下一次何時再見，只留下那張普通的魚群小畫。\n現在，旅人潛入庭院，魚仍可能從石柱之間游過。古代靈留下的空位沒有指定主人，也不需要有人來填補。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l04.png",
+      "text_id": "lore.v02.local.l04",
+      "text_revision": 1,
+      "anchor_local": [
+        2.0,
+        -4.2,
+        0.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l05",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l05"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L05",
+      "title": "看錯了方向的合奏",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.inner_nook",
+      "landmark_name": "院來如此",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "坐得稍遠的靈總是晚奏幾拍，換位後才發現人人都會慢半拍，索性改成互相追逐的兩段旋律。",
+      "full_text": "有一天，幾個靈約在庭院裡練習樂曲。他們分別坐在幾處石座上，其中一個坐得稍遠，聽見的聲音總比其他人慢了一點。\n每次曲子開始，他都以為大家還沒有開始，於是獨自晚奏了幾個音。第一遍如此，第二遍也是如此。大家停下來換座位，結果原本最準時的靈換到那個位置後，也開始慢了幾個音。\n這下誰也不好意思再怪別人。\n他們乾脆試著把慢下來的那段旋律保留下來，讓另一邊在稍後接續。原本一首短短的曲子，變成了兩段互相追逐的旋律。\n練完後，有個靈把幾個音符和座位位置隨手畫在小紙片上。另一個靈看了半天，竟把紙片轉了半圈。\n「原來你畫的是這邊呀？」\n大家又笑了起來。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l05.png",
+      "text_id": "lore.v02.local.l05",
+      "text_revision": 1,
+      "anchor_local": [
+        9.2,
+        -4.5,
+        -11.2
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l06",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l06"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L06",
+      "title": "少了一個座位",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.inner_nook",
+      "landmark_name": "院來如此",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "排石座的靈數了三次卻忘了把自己算進去，最後大家順勢改排成看得見水面的半圈。",
+      "full_text": "幾個靈打算在庭院裡排成一圈畫圖。負責準備座位的靈數了三次，確定石座的數量沒有錯。可是等大家都到了，他卻發現自己沒有位置。\n原來，他每一次數的都是來參加的其他靈，忘記把自己算進去。\n大家想了一會兒，有個靈索性坐到一旁的低石階，其餘幾個也跟著換了位置。最後沒有排成原先想好的圓圈，反而變成一個大家都看得見水面的半圈。\n當他們把畫攤開時，幾張畫上的庭院角度完全不同。負責排座位的靈把自己的畫放到中間，他畫的是大家搬來搬去的樣子。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l06.png",
+      "text_id": "lore.v02.local.l06",
+      "text_revision": 1,
+      "anchor_local": [
+        4.6,
+        -4.5,
+        -13.4
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l07",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l07"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L07",
+      "title": "岸邊的風線",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.reeds",
+      "landmark_name": "風生水起",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "原本打算多編幾件蘆葦掛飾，卻聽著微風輕碰蘆葦的聲響坐了一整天。",
+      "full_text": "一個住在水岸附近的靈，每天經過石座時，都會看看上面懸著的蘆葦掛飾。它們在微風裡輕輕晃動，偶爾相互碰一下，發出小小的聲響。\n有一天，他帶著還沒編完的掛飾坐下，編到一半便停了下來，聽著身旁那些已經掛好的作品。風時而輕、時而急，蘆葦隨著它改變方向。\n他原本打算今天再多做幾件，最後卻只完成一件。因為他花了太多時間坐在那裡，什麼也沒有做。\n離開之前，他把剛完成的掛飾安放在空著的石座旁。\n第二天，他又來了。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l07.png",
+      "text_id": "lore.v02.local.l07",
+      "text_revision": 1,
+      "anchor_local": [
+        -16.0,
+        0.1,
+        26.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l08",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l08"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L08",
+      "title": "漂木花器",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.reeds",
+      "landmark_name": "風生水起",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "一段漂來的木材旁被陸續擺上小花器與植物，路過的靈順手整理落葉，慢慢成了水岸小景。",
+      "full_text": "湖水曾經送來一段看似沒什麼用途的木材。一個靈把它帶到岸邊，試著找出適合放置花草的方式。另一個靈經過時，看見他在木材旁反覆移動小小的花器，還以為他正在整理座位。\n幾天後，那段木材附近多了幾盆植物。經過的靈才發現，原來那個靈不是要做一張長椅，而是想替水岸加上一點顏色。\n他也帶來了一件普通容器，放在旁邊。又有一個靈路過，順便將落在花器裡的葉子拿走。\n這一處小景就這樣被慢慢整理出來，並沒有正式的店鋪，也沒有誰要求所有居民都參與。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l08.png",
+      "text_id": "lore.v02.local.l08",
+      "text_revision": 1,
+      "anchor_local": [
+        -24.5,
+        0.4,
+        21.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l09",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l09"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L09",
+      "title": "編錯的草繩",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.reeds",
+      "landmark_name": "風生水起",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "打算編出長度一致的草繩，卻每次都多一圈或少一結，偏偏每一條都成了特別的樣子。",
+      "full_text": "一個靈本來打算編出長度相同的草繩。第一條少了一個結，第二條多了一圈，第三條則不知道從哪一步開始和前兩條都不同。\n他把三條並排放在石面上，認真研究了很久，最後又拿起一小段材料，打算重新試一次。\n另一個靈路過，問他是不是已經準備了三種不同的圖樣。他看了看石面，遲疑了一下，只回答：「我還在數。」\n到了傍晚，石面上多了一條新的繩子。這次長度總算正確，可是繩結的位置全都偏到另一側。\n他把繩子們整理好，留到下次繼續。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l09.png",
+      "text_id": "lore.v02.local.l09",
+      "text_revision": 1,
+      "anchor_local": [
+        -7.5,
+        0.6,
+        30.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l10",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l10"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L10",
+      "title": "岸石上的潮痕：魚到底有幾條？",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.carved_stone",
+      "landmark_name": "水落石出",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "淺灘魚群折返游過被重覆畫了兩排，兩個靈改畫上小箭頭，記下那個熱鬧的下午。",
+      "full_text": "某次水位較低的日子，兩個靈在岸石旁觀察魚群。他們約好各自記下看見的魚，再比較結果。\n第一個靈看見一群小魚游過淺灘，便畫了一排小魚。過了一會兒，魚群又從另一側游回來，他又畫了一排。\n第二個靈看著他的紀錄，指了指水面。\n「可是那不是剛剛那一群嗎？」\n第一個靈愣了一下，把其中一排圖案旁邊畫上小小的箭頭。他們繼續觀察，這次想改成看魚游往哪裡，而不是努力記住總數。\n等到水面逐漸遮住低處刻痕，兩個靈已經留下幾個魚形和水線。最後的記錄沒有一個精確的魚群總數，卻保留了他們那個下午的觀察。\n多年後，旅人仍可以從岩石上的小魚圖案想像那次有些混亂的記錄。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l10.png",
+      "text_id": "lore.v02.local.l10",
+      "text_revision": 1,
+      "anchor_local": [
+        34.0,
+        -0.6,
+        7.2
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l11",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l11"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L11",
+      "title": "水紋小石雕",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "poi.water.carved_stone",
+      "landmark_name": "水落石出",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "微風一次次改變湖面波紋，工藝者乾脆把不同時刻看見的水線都刻在同一塊小石雕上。",
+      "full_text": "一個工藝者坐在湖邊，想把那天看見的水紋刻在石頭上。當他準備動工時，湖面原本平靜的線條卻被一陣風打亂。\n他等了一會兒，水面變成另一種形狀。等風停了，又不再是最初的模樣。\n於是他改變原本的計畫，將不同時間看見的線條留在作品上。完成後，他把石雕放到靠近湖水的石面上，從稍遠處看了看，又換個角度看了看。\n水面仍然在變化。石雕就留在那裡，與湖光一起構成一小片風景。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l11.png",
+      "text_id": "lore.v02.local.l11",
+      "text_revision": 1,
+      "anchor_local": [
+        37.5,
+        -0.4,
+        24.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l12",
+      "region_id": "region.sky",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l12"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L12",
+      "title": "畫的是同一朵雲嗎？",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "sky",
+      "culture_name": "雲絮",
+      "landmark_id": "poi.sky.observatory",
+      "landmark_name": "雲來是你",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "三個靈約好畫同一朵雲，畫完卻變成魚、倒山與一團線條，而天空那朵雲早已飄走。",
+      "full_text": "三個靈在石臺上玩一種很簡單的遊戲：各自畫下遠方同一朵雲，畫完之前不能看別人的作品。\n第一個靈畫了一條長長的魚。第二個畫了一座倒過來的山。第三個畫得最認真，最後在紙上留下一大團線條。\n「這是什麼？」\n第三個靈看著遠方，想了想才回答：「它剛剛還不是這個樣子。」\n他們重新望向天空，發現原本那朵雲已被風帶走，只剩下另一片薄薄的雲影。三張畫誰也無法證明自己畫得最像。\n於是他們把畫放在一起，又各自畫了一張。這次不約定要畫同一朵。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l12.png",
+      "text_id": "lore.v02.local.l12",
+      "text_revision": 1,
+      "anchor_local": [
+        -5.5,
+        18.6,
+        0.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l13",
+      "region_id": "region.sky",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l13"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L13",
+      "title": "飛錯方向的送件",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "sky",
+      "culture_name": "雲絮",
+      "landmark_id": "poi.sky.wind_cliff",
+      "landmark_name": "崖力山大",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "第一次被風繞回出發地，第二次飛得很順卻把包裹忘在岩面上，第三趟總算把路都認熟了。",
+      "full_text": "一個靈答應把一只裝有圖紙的普通包裹送到觀測石臺。出發前，他特地挑了一段看起來風很順的路。\n剛飛到崖邊，風便將他的飛行方向帶偏。他努力調整，最後平安落在一塊能停留的岩面上。當他抬起頭，發現出發的地方就在自己斜上方，原來他繞了一個大圈，又回到附近。\n第二次出發，他等了一小會兒，沿另一個方向飛行。這次飛得很好，卻忘了在出發前拿起放在岩面上的包裹。\n到了觀測石臺，他看了看空著的行囊，整個靈停在原地。\n等他第三次抵達時，等候的靈問他：「路上風很大嗎？」\n他停頓了一下，說：「今天我把附近的路都認熟了。」",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l13.png",
+      "text_id": "lore.v02.local.l13",
+      "text_revision": 1,
+      "anchor_local": [
+        46.0,
+        20.8,
+        22.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l14",
+      "region_id": "region.sky",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l14"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L14",
+      "title": "沒有開始的風景畫",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "sky",
+      "culture_name": "雲絮",
+      "landmark_id": "poi.sky.wind_cliff",
+      "landmark_name": "崖力山大",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "忙著找小石頭壓住被風吹翹的畫紙，等到擺穩時夕陽早已移開，只好改畫那兩塊小石頭。",
+      "full_text": "兩個靈來到崖邊，一個準備作畫，一個只是想陪對方看雲海。作畫的靈剛把紙放好，風便讓紙角翹了起來。陪伴的靈拿一塊小石頭壓住，另一側又翹起來。\n他們找了好幾次適合的擺放方式，最後終於讓紙安穩地留在石面上。\n此時夕陽已經移到另一側。\n作畫的靈望著空白紙張，想了一會兒，畫下兩塊壓在紙角的小石頭。陪伴的靈看了看畫，又看看剛才忙了半天的自己，也在畫的一旁補上一條歪斜的線。\n那天他們沒有畫成原本想畫的天空，但帶著一張記錄兩個靈如何與風周旋的小畫回去。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l14.png",
+      "text_id": "lore.v02.local.l14",
+      "text_revision": 1,
+      "anchor_local": [
+        58.0,
+        21.6,
+        34.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l15",
+      "region_id": "region.cold",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l15"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L15",
+      "title": "回音裡的同伴",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "cold",
+      "culture_name": "霜眠",
+      "landmark_id": "poi.cold.cave_hamlet",
+      "landmark_name": "洞方不拜",
+      "action_label": "觀察遺念",
+      "card_excerpt": "短途探索者走進寒地天然岩洞，呼喊與回音層層交疊，直到眾人發現回應的只是自己的聲音。",
+      "full_text": "幾個靈第一次來到這處岩洞，打算看看裡面有什麼。他們在洞口停留片刻，確認同伴的位置，才沿著可安全通過的天然岩面深入。\n其中一個靈在較空曠的地方發出短短的呼聲，洞裡立刻傳回一模一樣的聲音。他高興地又試了一次。另一個靈從旁邊回了一句，回音也跟著回來。\n過了一會兒，兩邊的聲音交疊在一起。原本想認真記錄洞穴的靈停下來，指著洞裡，問究竟是哪個同伴在回答。\n大家才發現，剛才那個聽起來很遠的回應，只是自己的聲音。\n他們在不妨礙自然的地方留下簡單的觀察記錄，完成探勘後便一同離開。",
+      "narrator_line": "雪落在山上，水卻記得自己的道路。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l15.png",
+      "text_id": "lore.v02.local.l15",
+      "text_revision": 1,
+      "anchor_local": [
+        -18.0,
+        5.8,
+        11.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l16",
+      "region_id": "region.cold",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l16"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L16",
+      "title": "企鵝的前面",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "cold",
+      "culture_name": "霜眠",
+      "landmark_id": "poi.cold.cave_hamlet",
+      "landmark_name": "洞方不拜",
+      "action_label": "觀察遺念",
+      "card_excerpt": "探索者想記下冰雪坡上企鵝前進的方向，牠們卻每畫一筆就轉向，最後紙上畫滿各朝一方的企鵝。",
+      "full_text": "一次寒地旅程中，一個靈想記下遠處幾隻企鵝的移動方式，便找了個合適的位置停下來觀察。\n他剛在紀錄上畫出牠們的方向，企鵝便轉往另一邊。他換了一個角度再畫，企鵝又改變了方向。\n同行的靈看了看他的圖，忍不住指出：圖上的每一隻企鵝都正在朝不同方向走。\n最後，他在紙上畫了一整排不同姿勢的企鵝。同行的靈把其中一個姿勢圈起來，說那個看起來最像剛才發現他們的那隻。\n兩個靈收起記錄，繼續原本的探勘。企鵝則繼續牠們自己的生活。",
+      "narrator_line": "雪落在山上，水卻記得自己的道路。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l16.png",
+      "text_id": "lore.v02.local.l16",
+      "text_revision": 1,
+      "anchor_local": [
+        -16.0,
+        5.2,
+        23.5
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l17",
+      "region_id": "region.cold",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l17"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L17",
+      "title": "等一滴水",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "cold",
+      "culture_name": "霜眠",
+      "landmark_id": "poi.cold.melt_pool",
+      "landmark_name": "池之以恆",
+      "action_label": "觀察遺念",
+      "card_excerpt": "在冰池旁約好觀察水滴變化，同伴跑去追蹤狐狸足跡回來時，紀錄紙上只認真畫了一滴水。",
+      "full_text": "兩個短途探索者發現岩池旁的冰面上有一些水滴。他們想觀察冰與水之間的變化，便暫時坐在能安全停留的位置。\n第一個靈認真地看著其中一滴水，另一個靈則不停看周圍的景色。他們原先說好，等水滴產生變化便記下所見。\n過了一會兒，第二個靈突然發現附近有狐狸經過的痕跡，便想記錄那個新發現。第一個靈仍然盯著水滴，直到同伴回來。\n「怎麼樣？」\n「我看到一滴水。」\n「然後呢？」\n他把紀錄拿出來，除了那滴水以外，什麼都沒有畫。\n兩個靈把各自的發現留在紀錄裡，結束觀察後離開寒地。沒有人需要得到一個驚人的結果，這次探勘依然值得記下。",
+      "narrator_line": "雪落在山上，水卻記得自己的道路。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l17.png",
+      "text_id": "lore.v02.local.l17",
+      "text_revision": 1,
+      "anchor_local": [
+        20.0,
+        4.6,
+        25.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l18",
+      "region_id": "region.forest",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l18"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L18",
+      "title": "忘記帶回來的蘆葦",
+      "category": "旅途與探索",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "forest",
+      "culture_name": "森鈴",
+      "landmark_id": "",
+      "landmark_name": "",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "三次飛往水岸交換蘆葦，前兩次分別被漂木花器與湖畔演奏分心，第三次靠畫紙總算帶回。",
+      "full_text": "一個靈帶著幾件普通陶器去水岸，原本打算交換編織材料。回程時，他帶了一件很喜歡的漂木花器，才發現要帶回去的蘆葦一件也沒有拿到。\n第二次出發，他在行囊上打了一個小結提醒自己。這次他又遇見有人在水岸演奏，便停下來聽了一會兒。回到森林，行囊上的小結還在，蘆葦卻依舊沒帶回來。\n第三次，他沒有再打結。他把要帶回來的東西畫在一張紙上，並且將紙放在行囊最容易看到的位置。這次終於成功。\n只是等他回到原本要使用蘆葦的地方，另一個靈已經用別的材料完成了作品。兩個靈看著他辛苦帶回來的蘆葦，決定用它再做一些新的東西。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l18.png",
+      "text_id": "lore.v02.local.l18",
+      "text_revision": 1,
+      "anchor_local": [
+        -36.0,
+        4.2,
+        16.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l19",
+      "region_id": "region.sky",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l19"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L19",
+      "title": "一首曲子的三種唱法",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "sky",
+      "culture_name": "雲絮",
+      "landmark_id": "",
+      "landmark_name": "",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "來自不同島嶼的靈合奏各自記得的旋律，沒有選出唯一標準版本，只約好下次再一起奏樂。",
+      "full_text": "有幾個靈來自不同地方，約定一起演奏各自記得的旋律。其中兩個靈以為對方知道同一首曲子，另一個則以為今天只是來聽音樂。\n當旋律開始，大家才發現每個版本都不太一樣。他們輪流演奏給對方聽，有時只相差幾個音，有時連節奏也不同。\n原本坐在旁邊聽音樂的靈，最後加入了最簡單的一段節拍。幾個靈沒有為曲子定出唯一正確的版本，只約好下次帶自己喜歡的樂器再來。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l19.png",
+      "text_id": "lore.v02.local.l19",
+      "text_revision": 1,
+      "anchor_local": [
+        -18.0,
+        6.2,
+        -26.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l20",
+      "region_id": "region.forest",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l20"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L20",
+      "title": "還沒有換掉的石板",
+      "category": "生活記憶",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "forest",
+      "culture_name": "森鈴",
+      "landmark_id": "",
+      "landmark_name": "",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "量好尺寸並擺在一旁的備用石片一直沒有換上，沒有確切記錄說明那天為何停下了工作。",
+      "full_text": "一個靈發現常走的小路上有片石板裂了。他量好位置，將備用的石片放在旁邊，打算隔天再換。\n第二天，他順路帶來幾件要整理的生活器物，一件一件放在石板附近。工作還沒開始，他便想起另一件事情，暫時離開。\n記憶到這裡就沒有後續了。現在，旅人可能仍然看見原先的裂痕與附近的普通石片。它究竟為何沒有被換上，沒有留下確切記錄。",
+      "narrator_line": "這些記錄並不完整。有些問題，仍然沒有答案。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l20.png",
+      "text_id": "lore.v02.local.l20",
+      "text_revision": 1,
+      "anchor_local": [
+        -28.0,
+        4.5,
+        -18.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l21",
+      "region_id": "region.sky",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l21"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L21",
+      "title": "會找座位的風",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "sky",
+      "culture_name": "雲絮",
+      "landmark_id": "",
+      "landmark_name": "",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "高空流傳的小趣談說風到了傍晚會找一朵圓圓的雲坐著歇息，兩個靈相視而笑望著雲影。",
+      "full_text": "古代的靈有時會說，風也需要休息。每天在島嶼之間到處跑，到了傍晚，就會找一片雲坐一下。\n於是有個靈認真地望著天空，指著一片圓圓的雲說，今天風大概找到了一張舒服的椅子。\n另一個靈回答：「那你不要坐那邊，免得擠到它。」\n這只是個玩笑。兩個靈最後還是坐在原本的位置，看著雲慢慢改變形狀。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l21.png",
+      "text_id": "lore.v02.local.l21",
+      "text_revision": 1,
+      "anchor_local": [
+        16.0,
+        11.4,
+        34.0
+      ]
+    },
+    {
+      "event_id": "story.v02.local.l22",
+      "region_id": "region.water",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.local.l22"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "L22",
+      "title": "把湖光裝進杯裡",
+      "category": "地方文化",
+      "story_layer": "PRESENTATION_ONLY",
+      "is_contemporary": false,
+      "island_id": "water",
+      "culture_name": "流澄",
+      "landmark_id": "",
+      "landmark_name": "",
+      "action_label": "翻閱記憶",
+      "card_excerpt": "用普通杯子盛水往陽光方向挪了挪，雖知裡面只是清水，大家仍輪流欣賞那片會變色的反光。",
+      "full_text": "有一則小故事說，從前有個靈喜歡湖面的顏色，想把它帶回家。他用一只普通杯子盛了些水，抬起杯子一看，裡面只是很普通的水。\n於是他坐在岸邊，把杯子往光線照來的方向挪了一下。杯裡總算有了一小片亮亮的反光。\n回家的路上，反光一下消失、一下出現。他後來和同伴說，自己帶回了一杯會變色的湖光。大家都知道他只帶回了普通的水，卻仍然輪流看著那只杯子。",
+      "narrator_line": "曾經，有一些靈在這裡度過平凡的日子。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_l22.png",
+      "text_id": "lore.v02.local.l22",
+      "text_revision": 1,
+      "anchor_local": [
+        -26.0,
+        0.2,
+        -6.0
+      ]
+    },
+    {
+      "event_id": "story.v02.present.p01",
+      "region_id": "region.home",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.present.p01"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "P01",
+      "title": "從島底看天空",
+      "category": "當代遊歷",
+      "story_layer": "PLAYER_PRESENT",
+      "is_contemporary": true,
+      "island_id": "home",
+      "culture_name": "當代遊歷",
+      "landmark_id": "poi.home.inverted_waterfall",
+      "landmark_name": "倒懸青瀑",
+      "action_label": "閱讀隨筆",
+      "card_excerpt": "從主島邊緣向下飛近倒懸青瀑，遠景水幕逐漸化作垂藤、岩面與透光的水霧。",
+      "full_text": "旅人可以從主島邊緣向下飛，遠遠看見水景與垂落的植物。當視角靠近，原本模糊的水幕逐漸露出岩面、藤蔓和細小的水霧。他可以停留一會兒，也可以繼續向遠方飛去。\n在適合的自然狀態下，光線穿過霧氣，島底便呈現與地表不同的景色。",
+      "narrator_line": "今天的天空很開闊。你可以去任何想去的地方。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_p01.png",
+      "text_id": "lore.v02.present.p01",
+      "text_revision": 1,
+      "anchor_local": [
+        46.5,
+        -8.5,
+        71.0
+      ]
+    },
+    {
+      "event_id": "story.v02.present.p02",
+      "region_id": "region.home",
+      "discover_rules": [],
+      "condition_groups": [
+        []
+      ],
+      "alternative_paths": [],
+      "causal_refs": [],
+      "effect_refs": [],
+      "presentation_refs": [
+        "presentation.story.v02.present.p02"
+      ],
+      "is_region_capstone": false,
+      "presentation_only": true,
+      "story_code": "P02",
+      "title": "在湖邊度過的一天",
+      "category": "當代遊歷",
+      "story_layer": "PLAYER_PRESENT",
+      "is_contemporary": true,
+      "island_id": "home",
+      "culture_name": "當代遊歷",
+      "landmark_id": "poi.home.mirror_pond",
+      "landmark_name": "靜水映天",
+      "action_label": "閱讀隨筆",
+      "card_excerpt": "在靜水映天停留，看湖面映出晨昏的天色。",
+      "full_text": "旅人可以早晨從湖邊出發，傍晚回到同一片湖水。若他選擇停留整個下午，便會看見天空與水面的顏色逐漸改變。若他想在附近擺放物件、演奏樂器、與自己的生物夥伴相處，也可以自由進行。\n這座湖不要求旅人完成任何事情。今天，旅人就在湖邊度過。",
+      "narrator_line": "世界還有很多地方可以去。",
+      "illustration_path": "res://assets/ui/story_illustrations/v02_p02.png",
+      "text_id": "lore.v02.present.p02",
+      "text_revision": 1,
+      "anchor_local": [
+        -18.0,
+        0.4,
+        8.0
+      ]
+    }
+  ],
+  "effects": [],
+  "clues": [
+    {
+      "clue_id": "clue.v02.leaf_jar",
+      "text_id": "lore.v02.clue.leaf_jar",
+      "source_anchor_id": "region.explore.forest_slot.anchor.root_court",
+      "related_event_ids": [
+        "story.v02.local.l01"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.local.l01",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.forest",
+      "story_layer": "地方傳說",
+      "time_tag": "before_chengguang",
+      "text_zh_tw": "石渠邊的陶罐留著葉脈的痕跡，旁邊多出了幾顆種子。"
+    },
+    {
+      "clue_id": "clue.v02.two_rows",
+      "text_id": "lore.v02.clue.two_rows",
+      "source_anchor_id": "region.explore.water_slot.anchor.submerged_house",
+      "related_event_ids": [
+        "story.v02.local.l05"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.local.l05",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.water",
+      "story_layer": "地方傳說",
+      "time_tag": "before_chengguang",
+      "text_zh_tw": "院落裡的座位排成兩排，像是留給互相追逐的旋律。"
+    },
+    {
+      "clue_id": "clue.v02.shore_arrows",
+      "text_id": "lore.v02.clue.shore_arrows",
+      "source_anchor_id": "region.explore.water_slot.anchor.lower_outflow",
+      "related_event_ids": [
+        "story.v02.local.l10"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.local.l10",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.water",
+      "story_layer": "旅人見聞",
+      "time_tag": "before_chengguang",
+      "text_zh_tw": "岸石上畫了兩排魚，還補上了小箭頭。"
+    },
+    {
+      "clue_id": "clue.v02.cloud_sketches",
+      "text_id": "lore.v02.clue.cloud_sketches",
+      "source_anchor_id": "region.explore.sky_slot.anchor.lower_lookout",
+      "related_event_ids": [
+        "story.v02.local.l12"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.local.l12",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.sky",
+      "story_layer": "旅人見聞",
+      "time_tag": "before_chengguang",
+      "text_zh_tw": "筆記裡有三張畫著同一朵雲的圖，每張都不一樣。"
+    },
+    {
+      "clue_id": "clue.v02.long_echo",
+      "text_id": "lore.v02.clue.long_echo",
+      "source_anchor_id": "region.explore.rock_slot.anchor.chamber_stele",
+      "related_event_ids": [
+        "story.v02.local.l15"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.local.l15",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.cold",
+      "story_layer": "旅人見聞",
+      "time_tag": "before_chengguang",
+      "text_zh_tw": "岩洞裡的回音很長，答話的只有自己的聲音。"
+    },
+    {
+      "clue_id": "clue.v02.waterfall_mist",
+      "text_id": "lore.v02.clue.waterfall_mist",
+      "source_anchor_id": "home.v7.pond_east",
+      "related_event_ids": [
+        "story.v02.present.p01"
+      ],
+      "knowledge_conditions": [
+        {
+          "op": "was_event_completed",
+          "id": "story.v02.present.p01",
+          "equals": true
+        }
+      ],
+      "mentioned_texts": {},
+      "media_refs": [],
+      "region_id": "region.home",
+      "story_layer": "旅人見聞",
+      "time_tag": "present",
+      "text_zh_tw": "倒懸青瀑的水霧裡，藤蔓與岩面慢慢顯現。"
+    }
+  ]
+}

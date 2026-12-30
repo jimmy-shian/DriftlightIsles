@@ -1,0 +1,53 @@
+# 《浮光群島》VISUAL PLUS v1.0：美術樣機色票與配置候選
+# 注意：本檔所有 HEX、形容詞、權重與策略都是「提案／LookDev 起點」，非使用者已封存數值。
+# 目標：比 Sky 光遇略更低模，但仍柔和、夢幻、原創、有空氣感。
+# 本檔不對應任何已存在的 Godot class 或正式引擎 config；由實作 Agent 視專案結構映射。
+metadata:
+  version: "1.0.0-plus-candidate"
+  status: "CANDIDATE_NOT_APPROVED"
+  coordinate_space: "illustrative_sRGB_HEX"
+  applies_to: "new-lookdev-preview-only"
+  do_not_override_existing_world_saves: true
+
+candidate_palette:
+  sky_zenith: "#91BCD7"          # 舒適天青
+  sky_horizon: "#D1E7E4"         # 較淡的地平線
+  ambient_haze: "#D5E4DE"        # 空氣透視
+  grass_base: "#87B96C"          # 柔和草地（非螢光綠）
+  grass_sunlit: "#A4CE85"        # 受光草地
+  grass_shade: "#6F9E70"         # 陰影草地
+  earth_exposed: "#A78161"       # 暖棕裸土
+  earth_wet: "#7F6957"           # 濕土
+  cliff_rock_light: "#7E8A83"    # 岩石亮部
+  cliff_rock_base: "#677770"     # 岩石基色
+  cliff_rock_shade: "#516660"    # 岩石陰部，不代表強制最低亮度
+  timber: "#987554"              # 木材
+  lake_shallow: "#79C7C4"        # 淺水色
+  lake_deep: "#4F9DB2"           # 深水色
+
+visual_policies:
+  geometry:
+    primary_shape: "authored_silhouette_for_main_islands"
+    forms: "broad_soft_terrain_with_sparing_deliberate_facets"
+    forbid: ["regular_pancake_island", "random_spike_dominance", "visual_only_terrain_overrides"]
+  materials:
+    classification: "terrain_semantics_first"
+    supported_inputs: ["slope", "local_elevation", "water_proximity", "rock_exposure", "path_masks", "habitat", "committed_edits"]
+    prohibit_primary_per_triangle_random_classification: true
+    preferred_regions: "coherent_contiguous_patches_with_controlled_variation"
+  trees:
+    structure: "habitat_groves_clearings_edges"
+    forbid: ["uniform_equal_spaced_distribution", "unvalidated_collisions"]
+  underside:
+    style: "legible_main_rock_masses_with_secondary_strata"
+    forbid: ["uniform_dark_cone", "unreadable_backface_black"]
+  atmosphere:
+    style: "soft_daylight_gentle_haze_visible_depth_layers"
+    forbid: ["bloom_dependent_readability", "heavy_fog_hiding_interactions"]
+
+lookdev_gate:
+  required_cameras: ["HERO-01", "TOP-02", "UNDER-03", "PLAYER-04"]
+  required_day_stages: ["day", "dusk"]
+  approval_state: "NOT_APPROVED"
+  color_values_are_mandatory: false
+  final_numeric_thresholds: "TBD_after_approved_Golden_Scene_and_Android_test"

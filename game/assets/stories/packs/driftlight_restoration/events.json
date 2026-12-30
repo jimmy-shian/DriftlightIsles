@@ -1,0 +1,334 @@
+{
+	"events": [
+		{
+			"event_id": "restore.home.pond",
+			"region": "home",
+			"version": 1,
+			"discover": [
+				[
+					{
+						"fact": "visited",
+						"id": "water:pond"
+					}
+				]
+			],
+			"conditions": [
+				[
+					{
+						"fact": "home_fish",
+						"count": 1
+					}
+				],
+				[
+					{
+						"fact": "visited",
+						"id": "water:pond"
+					},
+					{
+						"fact": "visited",
+						"id": "site:home_fall"
+					}
+				]
+			],
+			"note": "池塘邊的花多了一些，蝴蝶也停得久了。",
+			"effects": [
+				{
+					"effect_id": "flowers",
+					"kind": "plants",
+					"plant": "meadow",
+					"at": [
+						-26.0,
+						4,
+						-6.0
+					],
+					"reach": 9,
+					"count": 46
+				},
+				{
+					"effect_id": "stars",
+					"kind": "plants",
+					"plant": "starbloom",
+					"at": [
+						-26.0,
+						4,
+						-6.0
+					],
+					"reach": 9,
+					"count": 18
+				},
+				{
+					"effect_id": "butterflies",
+					"kind": "butterflies",
+					"at": [
+						-26.0,
+						4,
+						-6.0
+					],
+					"count": 7
+				}
+			]
+		},
+		{
+			"event_id": "restore.forest.stream",
+			"region": "forest",
+			"version": 1,
+			"discover": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:forest_stream"
+					}
+				]
+			],
+			"conditions": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:forest_stream"
+					},
+					{
+						"fact": "visited",
+						"id": "site:forest_tree"
+					}
+				]
+			],
+			"note": "石渠旁的蕨葉長得更密，水面有細小的光。",
+			"effects": [
+				{
+					"effect_id": "ferns",
+					"kind": "plants",
+					"plant": "fern",
+					"at": [
+						-350.0,
+						14,
+						-86.0
+					],
+					"reach": 9,
+					"count": 48
+				},
+				{
+					"effect_id": "water_light",
+					"kind": "glimmer",
+					"at": [
+						-343.0,
+						12.3,
+						-98.9
+					],
+					"box": [
+						5.5,
+						0.2,
+						0.7
+					],
+					"count": 24,
+					"tint": "9fdcea"
+				},
+				{
+					"effect_id": "butterflies",
+					"kind": "butterflies",
+					"at": [
+						-351.0,
+						14,
+						-84.0
+					],
+					"count": 6
+				}
+			]
+		},
+		{
+			"event_id": "restore.water.shore",
+			"region": "water",
+			"version": 1,
+			"discover": [
+				[
+					{
+						"fact": "visited",
+						"id": "water:wetland"
+					}
+				]
+			],
+			"conditions": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:water_court"
+					}
+				],
+				[
+					{
+						"fact": "visited",
+						"id": "site:water_reeds"
+					},
+					{
+						"fact": "visited",
+						"id": "site:water_stone"
+					}
+				]
+			],
+			"note": "湖岸的蘆葦更密了，水邊有柔和的光。",
+			"effects": [
+				{
+					"effect_id": "reeds",
+					"kind": "plants",
+					"plant": "reed",
+					"at": [
+						286.0,
+						-7,
+						-225.0
+					],
+					"reach": 8,
+					"count": 26
+				},
+				{
+					"effect_id": "flowers",
+					"kind": "plants",
+					"plant": "meadow",
+					"at": [
+						286.0,
+						-7,
+						-221.0
+					],
+					"reach": 9,
+					"count": 34
+				},
+				{
+					"effect_id": "water_light",
+					"kind": "glimmer",
+					"at": [
+						290.0,
+						-7.4,
+						-236.0
+					],
+					"box": [
+						6.0,
+						0.4,
+						4.0
+					],
+					"count": 26,
+					"tint": "a8e4e6"
+				}
+			]
+		},
+		{
+			"event_id": "restore.sky.terrace",
+			"region": "sky",
+			"version": 1,
+			"discover": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:sky_terrace"
+					}
+				]
+			],
+			"conditions": [
+				[
+					{
+						"fact": "at_site",
+						"id": "sky_terrace"
+					},
+					{
+						"fact": "time",
+						"phase": "dusk"
+					}
+				],
+				[
+					{
+						"fact": "visited",
+						"id": "site:sky_terrace"
+					},
+					{
+						"fact": "visited",
+						"id": "site:sky_cliff"
+					}
+				]
+			],
+			"note": "石臺旁的風羽草多了，風裡帶著微光。",
+			"effects": [
+				{
+					"effect_id": "plumes",
+					"kind": "plants",
+					"plant": "plume",
+					"at": [
+						28.0,
+						75,
+						-424.0
+					],
+					"reach": 9,
+					"count": 36
+				},
+				{
+					"effect_id": "wind_light",
+					"kind": "glimmer",
+					"at": [
+						24.0,
+						75.5,
+						-430.0
+					],
+					"box": [
+						6.0,
+						1.6,
+						6.0
+					],
+					"count": 28,
+					"tint": "ffcf94"
+				}
+			]
+		},
+		{
+			"event_id": "restore.cold.pool",
+			"region": "cold",
+			"version": 1,
+			"discover": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:cold_pool"
+					}
+				]
+			],
+			"conditions": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:cold_cave"
+					},
+					{
+						"fact": "visited",
+						"id": "site:cold_pool"
+					}
+				]
+			],
+			"note": "池邊的霜花多了，水面有淡淡的光。",
+			"effects": [
+				{
+					"effect_id": "frost",
+					"kind": "plants",
+					"plant": "frost",
+					"at": [
+						341.0,
+						42,
+						241.0
+					],
+					"reach": 8,
+					"count": 42
+				},
+				{
+					"effect_id": "water_light",
+					"kind": "glimmer",
+					"at": [
+						339.0,
+						42.0,
+						237.0
+					],
+					"box": [
+						3.2,
+						0.5,
+						3.2
+					],
+					"count": 22,
+					"tint": "cfe3f2"
+				}
+			]
+		}
+	]
+}

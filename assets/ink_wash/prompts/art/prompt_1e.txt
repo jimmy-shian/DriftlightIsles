@@ -1,0 +1,28 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO labels ("FRONT/SIDE/BACK"), NO banners, NO dividing lines, NO frames.
+- CRITICAL EYE RULE (D-033): ALL creatures and spirits MUST have ONLY tiny soft glowing WARM GOLD (or pale cyan for frost wisp) round dot eyes like gentle forest spirits. NO dark black pupils, NO irises, NO sclera, NO eyebrows, NO cartoon mouth slits (calm serene spirit expressions).
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 16:9 landscape, completely flat solid uniform chroma-key NEON GREEN #00E676 background, with 3 evenly spaced orthographic-3/4 views side-by-side at identical height and wide empty vertical green gaps between views: LEFT front view, CENTER left-facing side profile view, RIGHT true 180-degree back view):
+
+1) id: "CREA-01_sheep_3view"
+Subject: Fluffy Meadow Sheep ("cloud-slope sheep"). Rounded soft cloud-puff body in raw linen cream wool (#E8DECE) with delicate cocoa-ink wool curl strokes, pale cocoa-brown face and slender stubby legs, wearing a small muted mist-sage knitted scarf neckband with a tiny matte brass bell. Tiny warm-gold glowing round dot eyes ONLY with faint peach cheek blush, NO mouth line, NO pupils.
+
+2) id: "CREA-02_deer_3view"
+Subject: Luminous Forest Deer ("glow deer"). Graceful serene slender young deer painted in pale warm cream-fawn and muted sage-taupe washes with delicate pale-gold starlight spots along its back, slim branching antlers softly tipped in pale mist-cyan and warm ivory gold (subtle, NOT blazing bloom), tiny warm-gold glowing round dot eyes ONLY, NO dark nose slit/mouth.
+
+3) id: "CREA-03_fox_3view"
+Subject: Warm Ember Spirit Fox ("ember fox"). Cozy plump-cheeked storybook fox in muted terracotta (#B87A61) and warm ochre (#CFAF72) with raw linen cream belly and cheek fur, large fluffy curved tail fading gently to pale cream and soft warm amber tip (subtle flame-like taper, NO harsh fire glow). Tiny warm-gold glowing round dot eyes ONLY, NO pupils, NO grin. Back view must show true rear of head, ears, back, and curled tail.
+
+4) id: "CREA-06_frost_wisp_3view"
+Subject: Gentle Frost Wisp Spirit. Small round floating/standing spirit sharing the Traveler's serene cloaked silhouette (NO arms, NO hands, NO sleeves): round pale cream-ice hood, multi-layered petal-scalloped mist slate-blue (#72909E) and frosty ivory cloak skirt, thin delicate hexagonal pale-ice crystal halo ring above head. Tiny soft glowing pale-cyan round dot eyes ONLY, NO mouth.
+
+5) id: "FISH-01_koi_3view"
+Subject: Sky-Mirror Pond Koi fish. Plump gentle storybook ornamental koi hovering horizontally in 3/4 view with flowing scalloped ribbon fins and twin tail fin, watercolor ink patches of muted terracotta-rust (#B87A61), raw linen cream (#E8DECE), and soft charcoal-cocoa ink spots. Tiny warm-gold glowing round dot eyes ONLY, NO wide cartoon mouth.
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"CREA-01_sheep_3view","path":"..."},{"id":"CREA-02_deer_3view","path":"..."},{"id":"CREA-03_fox_3view","path":"..."},{"id":"CREA-06_frost_wisp_3view","path":"..."},{"id":"FISH-01_koi_3view","path":"..."}]

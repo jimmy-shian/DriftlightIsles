@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/arch_zone.gd" id="zone"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sky_material"]
+sky_top_color = Color(0.5529, 0.7294, 0.8235, 1)
+sky_horizon_color = Color(0.8627, 0.9137, 0.9255, 1)
+sky_curve = 0.2
+ground_bottom_color = Color(0.8627, 0.9137, 0.9255, 1)
+ground_horizon_color = Color(0.8627, 0.9137, 0.9255, 1)
+sun_angle_max = 0.0
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("sky_material")
+
+[sub_resource type="Environment" id="environment"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.7152, 0.7354, 0.7977, 1)
+ambient_light_sky_contribution = 0.0
+reflected_light_source = 1
+tonemap_mode = 0
+
+[node name="ArchZoneSample" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.788011, -0.39574, 0.471624, 0, 0.766044, 0.642788, -0.615661, -0.506524, 0.603651, 0, 30, 0)
+light_color = Color(1, 0.9731, 0.9212, 1)
+light_energy = 0.668
+light_specular = 0.0
+shadow_enabled = true
+shadow_blur = 2.0
+shadow_normal_bias = 2.0
+directional_shadow_mode = 0
+directional_shadow_max_distance = 60.0
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(0.966235, -0.0113996, 0.25741, 0, 0.999021, 0.0442424, -0.257663, -0.0427486, 0.965289, 4.7, 4.7, 15.8)
+current = true
+fov = 44.096
+near = 0.1
+far = 400.0
+
+[node name="ArchZone" type="Node3D" parent="."]
+script = ExtResource("zone")

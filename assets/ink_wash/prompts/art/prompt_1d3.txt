@@ -1,0 +1,24 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees) for furniture/stone; clean slight diagonal view for the staff. Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc underneath, NO readable text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 3 separate high-resolution images sequentially (each 1:1 square, single centered object with generous flat chroma margin on all 4 sides):
+
+1) id: "FURN-06_workbench"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Cozy handcrafted natural wood-and-stone crafting workbench. Sturdy warm walnut-brown plank tabletop, one side resting on stacked rounded pale grey stone hearth corner block, lower wooden shelf holding rolled pale linen cloth and tiny clay jars, tabletop holding a wooden mallet, a small ceramic herb pot, and a short muted beeswax candle stub (NO blazing fire, NO intense glow).
+
+2) id: "NARR-03_bookmark_stone"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Quiet weathered ancient memory bookmark stele/standing stone resting on a two-tier rounded limestone plinth. Tall slender slightly organic-tapered pale grey-tan stone slab adorned with a faint sculpted cloud-scroll relief curve and tiny muted sage moss flecks at its base. STRICTLY BLANK weathered stone surface: NO carved letters, NO runes, NO readable text.
+
+3) id: "TOOL-01_swiss_staff"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Single handcrafted traveler's Light Multi-Tool Staff angled neatly at 45 degrees diagonal across the square frame. Slender carved warm honey-brown wooden wand shaft with two delicate matte brass collar bands and a graceful small teardrop-cradle tip holding a soft muted pearl-cream and pale-gold translucent crystal orb (handcrafted cozy tool look, NOT heavy ancient stone relic, NO laser beams or bright lens flare).
+
+When all 3 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FURN-06_workbench","path":"..."},{"id":"NARR-03_bookmark_stone","path":"..."},{"id":"TOOL-01_swiss_staff","path":"..."}]

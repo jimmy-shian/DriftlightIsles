@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="ProceduralSkyMaterial" id="sky_material"]
+sky_top_color = Color(0.6, 0.76, 0.83, 1)
+sky_horizon_color = Color(0.94, 0.93, 0.88, 1)
+ground_bottom_color = Color(0.81, 0.84, 0.87, 1)
+ground_horizon_color = Color(0.94, 0.93, 0.88, 1)
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("sky_material")
+
+[sub_resource type="Environment" id="environment"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 3
+
+[sub_resource type="StandardMaterial3D" id="ground_material"]
+albedo_color = Color(0.65, 0.7, 0.53, 1)
+
+[sub_resource type="CylinderMesh" id="island_mesh"]
+material = SubResource("ground_material")
+top_radius = 75.0
+bottom_radius = 40.0
+height = 30.0
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.383, 0.321, 0, 0.643, 0.766, -0.5, -0.663, 0.557, 0, 60, 0)
+shadow_enabled = true
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.906, 0.423, 0, -0.423, 0.906, 0, 60, 140)
+current = true
+fov = 50.0
+far = 1000.0
+
+[node name="IslandScale150m" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -15, 0)
+mesh = SubResource("island_mesh")

@@ -1,0 +1,28 @@
+Use reference image 1 (v7_1_B_ink_wash.jpg) ONLY for art technique and watercolor palette (Direction B Japanese fountain-pen ink-wash watercolor). Use reference image 2 (official traveler sheet) ONLY for exact character silhouette, proportions, halo, and cloak design.
+STRICT STYLE RULES:
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor washes with subtle paper grain: raw linen cream (#E8DECE), pale ochre-gold (#CFAF72), dusty cool lavender-grey inside cloak lining (#9B94A3), soft cocoa-brown shoes (#6B5648).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/plastic/glossy highlights, NO blinding neon halo bloom, NO pure black outlines, NO cast ground shadows, NO text/labels/banners/UI frames.
+- CRITICAL CHARACTER ANATOMY: 2.2 head-to-body ratio, round wrapped cream cloth hood, two simple tiny dark cocoa round dot eyes, tiny calm horizontal line mouth, closed bell-shaped poncho cloak draped cleanly down to ankles, thin flat matte pale-gold floating halo ring above head with 3 tiny delicate star flecks, two tiny stubby brown rounded shoes peeking under hem. STRICTLY NO ARMS, NO HANDS, NO SLEEVES, NO SLEEVE HOLES, NO ARM BUMPS.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 2 separate high-resolution images sequentially:
+
+1) id: "TRAV-01_dawn_3view"
+Aspect ratio: 16:9 landscape.
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB) across the entire canvas with wide empty vertical magenta gaps clearly separating the 3 figures horizontally.
+Subject: Three evenly spaced standing orthographic-3/4 turn-around views of the Morning Light Traveler side by side at identical height and aligned baseline:
+- LEFT: Front view facing viewer (two dot eyes, tiny horizontal mouth, small diamond pale-gold clasp at collar, thin center seam with small diamond star hem motif).
+- CENTER: Right/Left side profile view facing left (smooth rounded wrapped hood profile, one dot eye and tiny mouth tick, bell cloak flowing slightly backward, ONE shoe visible beneath hem, zero arms).
+- RIGHT: Back view facing away (smooth wrapped hood back with subtle seam curves, capelet diamond star motif at upper back, vertical center seam to star motif at hem, two tiny shoes).
+NO labels ("FRONT/SIDE/BACK"), NO banners, NO ground oval shadows, NO dividing lines.
+
+2) id: "TRAV-04_glide"
+Aspect ratio: 1:1 square (or 4:3 landscape with generous margin).
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Single figure of the exact same Morning Light Traveler in peaceful open-wing gliding pose, 3/4 oblique view soaring slightly diagonally forward-left. The bell-shaped cloak remains completely closed over the torso and legs with two tiny shoes tucked beneath hem, while the collar-attached sleeveless shawl/cape splits smoothly backward into two graceful swallowtail wing-like cloth panels (muted linen cream outside, pale slate-lavender lining inside, fine matte pale-ochre leaf trim along edges). Thin matte gold floating halo above wrapped hood.
+STRICTLY NO arms, NO hands, NO sleeves, NO feathers, NO mechanical wings, NO glowing rim light bloom, NO ground shadow, NO motion lines.
+
+When both images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"TRAV-01_dawn_3view","path":"..."},{"id":"TRAV-04_glide","path":"..."}]

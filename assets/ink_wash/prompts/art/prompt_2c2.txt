@@ -1,0 +1,24 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/UI frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 4 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "DECOR-06_stone_lantern"
+Subject: Small handcrafted hearth stone carrying lantern (perforated warm-grey rounded stone housing, slender curved timber handle, soft pale ochre candle core inside with zero harsh bloom).
+
+2) id: "DECOR-07_tea_set"
+Subject: Quiet morning dew floral tea set resting on a small round warm-wood serving tray: one pale raw-linen ceramic teapot with gentle spout and two matching tiny rounded teacups with soft sage leaf motif.
+
+3) id: "DECOR-08_potted_plant"
+Subject: Cozy handcrafted terracotta ceramic flower pot filled with a lush soft cluster of rounded muted sage indoor foliage leaves and tiny cream buds.
+
+4) id: "DECOR-09_flat_stone"
+Subject: Smooth flat rounded weathered stepping-stone slab in warm grey-tan limestone with fine cocoa-ink fissures and tiny wisps of muted sage moss tucked along one rim.
+
+When all 4 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"DECOR-06_stone_lantern","path":"..."},{"id":"DECOR-07_tea_set","path":"..."},{"id":"DECOR-08_potted_plant","path":"..."},{"id":"DECOR-09_flat_stone","path":"..."}]

@@ -1,0 +1,32 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), dusty rose-pink (#D8A7AA), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO puffy volume glow, NO pure black outlines, NO baked cast ground shadows, NO grass patch discs under objects (clean isolated root/base contacting air on chroma key), NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 1:1 square, single centered subject with generous flat chroma margin on all 4 sides):
+
+1) id: "TREE-05_sakura"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Storybook low-poly-inspired rounded sakura cherry blossom tree painted in soft Japanese ink-wash watercolor. Graceful slightly curving warm cocoa-brown trunk with delicate forked roots, topped by airy layered clouds of muted dusty-pink and pale cream cherry blossoms with tiny fine ink petal clusters (NO neon pink, NO grass base disc, NO falling petals detached in air).
+
+2) id: "TREE-02_broadleaf"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Peaceful meadow broadleaf tree with sturdy slightly tapered warm brown bark trunk and softly rounded layered cloud-like foliage canopy in low-saturation sage green (#7C9274) and soft olive-ochre sunlit tufts (NO sharp spiky leaves, NO grass disc at base).
+
+3) id: "TREE-04_pine"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Gentle hillside pine conifer tree with 4 soft rounded scalloped tiers of muted cool sage-pine foliage (#5E7565 to #7C9274) and short sturdy cocoa-brown trunk (NO sharp jagged spikes, NO snow, NO grass disc at base).
+
+4) id: "FLORA-01_starlight_blossom"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Small delicate cluster of Starlight Blossom meadow flowers: 5 to 7 gentle stems rising from a neat tuft of low-saturation sage leaves with soft ivory-cream 5-petal blooms (#F2ECE0) and tiny pale ochre-gold dew centers (NO harsh white bloom, NO ground dirt mound).
+
+5) id: "HARV-01_mossy_boulder"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Natural faceted weathered warm-grey limestone boulder with layered cocoa-grey ink cracks and a cozy thick cushion cap of soft low-saturation sage moss draped over the top facets (NO grass mound, NO tiny loose pebbles detached outside contour).
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"TREE-05_sakura","path":"..."},{"id":"TREE-02_broadleaf","path":"..."},{"id":"TREE-04_pine","path":"..."},{"id":"FLORA-01_starlight_blossom","path":"..."},{"id":"HARV-01_mossy_boulder","path":"..."}]

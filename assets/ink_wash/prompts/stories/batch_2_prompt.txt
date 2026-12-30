@@ -1,0 +1,28 @@
+Using only your image generation tool (do NOT run shell commands, do NOT move or copy files, do NOT read repository code), generate exactly 5 separate 16:9 landscape illustrations (wide horizontal framing, roughly 1536x864) matching the Japanese light ink-wash watercolor sketchbook style of the attached reference image (v7_1_B_ink_wash.jpg).
+
+Global art direction (Direction B, strictly consistent across all images):
+- Delicate fine dip-pen cocoa-brown ink outlines (#3D322A) with subtle hand-drawn natural variation, never thick black comic lines.
+- Low-saturation mineral watercolor flat washes and gentle wet-on-wet bleeding: sage green (#7C9274), unbleached linen cream (#E8DECE), muted terracotta (#B87A61), mist blue-teal (#72909E), pale ochre (#CFAF72), and soft cool lavender-gray shadows.
+- Subtle warm handmade cotton/washi paper grain texture across the whole image, with soft pale watercolor breathing edge near the outer corners (no hard black border, no frame box, no text margin).
+- Strictly NO AI puffy/glossy 3D render highlights, NO plastic shine, NO strong orange-gold rim lighting, NO neon colors, NO European red-roof villages, NO windmills, NO baked text, NO letters, NO handwriting, NO watermarks, NO signatures.
+- Spirit/traveler anatomy rule (CRITICAL): every spirit/traveler is a tiny peaceful 2.2-head-tall armless silhouette wearing a distinct draped cloth hood fold over the head (visible hood rim and cape seam so it never looks like a plain chess pawn), simple round face with two tiny dark dot eyes and optional short calm line mouth, a bell-shaped cloak with subtle leaf trim, and a thin pale-gold floating halo. Strictly NO arms, NO hands, NO fingers, NO mittens, NO protruding sleeves. Place cups, tools, instruments, ropes, or papers resting quietly on tables, stones, or grass beside them.
+
+Generate these 5 images one by one:
+
+1. id: "v02_h01"
+Tranquil sunlit forest clearing beside mossy broadleaf trees on a floating island. Three tiny armless hooded spirit travelers in slightly varied linen, sage-green, and mist-blue draped hoods (distinct hood fold and cape seam, thin gold halos, dot eyes, strictly NO arms/hands/sleeves) gather peacefully around one broad weathered stone table. Laid flat across the stone table are several unrolled handmade parchment sheets with tiny faint doodle sketches of leaves, water ripples, clouds, and mountain strata (strictly zero letters or text).
+
+2. id: "v02_h02"
+Peaceful lakeside wooden pier on a floating water island extending over calm mist-teal water with distant tiny floating green islets under pale morning clouds. On the dock near weathered stacked stone cairns and soft reeds sit TWO tiny armless hooded spirit travelers (linen and mist-blue draped hoods, bell cloaks, thin gold halos, strictly NO arms/hands/sleeves) beside several tidy tied linen cloth bundles and small terracotta jars resting quietly on the wooden planks.
+
+3. id: "v02_h03"
+Quiet high-altitude stone lookout terrace perched above a vast pale lavender-gray and mist-blue sea of clouds with small distant floating islets. TWO tiny armless hooded spirit travelers (distinct draped hoods, thin gold halos, dot eyes, strictly NO arms/hands/sleeves) lean gently over a wide mossy stone table holding two large unrolled sheets of paper side by side: one has a neat empty grid pattern, the other has freehand swirling cloud and hill sketch lines (zero letters or text). Avoid strong orange glare.
+
+4. id: "v02_h04"
+Twilight-soft mossy stone overlook high on a forested floating island overlooking distant floating islets drifting in cool pale mist. Three tiny armless hooded spirit travelers (sage, linen, and slate-teal draped hoods, thin gold halos, strictly NO arms/hands/sleeves) stand slightly apart around a round carved stone slab; scattered loose blank and doodle-sketched parchment sheets rest quietly around the mossy stone and cliff grass, conveying calm quiet disagreement without violence or anger.
+
+5. id: "v02_h05"
+Windy high-altitude rocky lookout above a vast cool dusk sea of slate-blue, lavender-gray, and soft pale-ochre swirling cloud currents. On the left foreground sits ONE tiny armless hooded spirit traveler in peaceful 3/4 rear view (distinct draped linen hood fold, cape seam, thin gold halo, strictly NO arms/hands/sleeves) beside an open blank-and-faint-cloud-sketch notebook on flat rock. Further right sits a second tiny armless spirit beside a small tied cloth pack and rolled paper scrolls, watching shifting cloud shadows.
+
+After all 5 images finish generating, output ONLY a valid JSON array (no markdown fences, no commentary) with each entry matching the exact id and the generated image file path:
+[{"id":"v02_h01","path":"..."},{"id":"v02_h02","path":"..."},{"id":"v02_h03","path":"..."},{"id":"v02_h04","path":"..."},{"id":"v02_h05","path":"..."}]

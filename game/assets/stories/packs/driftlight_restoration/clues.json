@@ -1,0 +1,79 @@
+{
+	"clues": [
+		{
+			"clue_id": "restore.home.pond.hint",
+			"events": [
+				"restore.home.pond"
+			],
+			"known": [
+				[
+					{
+						"fact": "visited",
+						"id": "water:pond"
+					}
+				]
+			],
+			"text": "池塘的水很清，卻少了點動靜。"
+		},
+		{
+			"clue_id": "restore.forest.stream.hint",
+			"events": [
+				"restore.forest.stream"
+			],
+			"known": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:forest_stream"
+					}
+				]
+			],
+			"text": "石渠裡的水聲很輕，遠處還有一棵大樹。"
+		},
+		{
+			"clue_id": "restore.water.shore.hint",
+			"events": [
+				"restore.water.shore"
+			],
+			"known": [
+				[
+					{
+						"fact": "visited",
+						"id": "water:wetland"
+					}
+				]
+			],
+			"text": "湖水底下好像還有別的地方。"
+		},
+		{
+			"clue_id": "restore.sky.terrace.hint",
+			"events": [
+				"restore.sky.terrace"
+			],
+			"known": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:sky_terrace"
+					}
+				]
+			],
+			"text": "石臺上的雲，傍晚時也許不太一樣。"
+		},
+		{
+			"clue_id": "restore.cold.pool.hint",
+			"events": [
+				"restore.cold.pool"
+			],
+			"known": [
+				[
+					{
+						"fact": "visited",
+						"id": "site:cold_pool"
+					}
+				]
+			],
+			"text": "池水很靜，附近的岩洞有回音。"
+		}
+	]
+}

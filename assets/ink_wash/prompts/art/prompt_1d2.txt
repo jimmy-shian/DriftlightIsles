@@ -1,0 +1,28 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO bright glowing bloom halos, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/UI frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 4 separate high-resolution images sequentially (each 1:1 square, single centered object with generous flat chroma margin on all 4 sides):
+
+1) id: "DECOR-05_lantern"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Rustic hand-carved warm timber lantern post (matches the wooden hanging lantern post icon in the reference image) with a sturdy base bracket, diagonal wooden brace arm, and a hanging matte dark-bronze frame lantern emitting a gentle pale ochre-amber candle tint (NO harsh glow bloom, NO grass tuft at bottom).
+
+2) id: "FURN-05_aquarium"
+Background: Completely flat solid uniform chroma-key NEON GREEN (#00E676).
+Subject: Clean rectangular clear-glass tabletop ecological aquarium on a low warm stone-terracotta trim base. Soft translucent mist-blue water tint inside with tiny pale pebbles, delicate muted sage waterweeds, and 2 tiny peaceful pale-terracotta and cream koi fish silhouettes with tiny warm-gold dot eyes (NO wooden stand table, NO bright glare streaks).
+
+3) id: "FURN-01_bench"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Simple handcrafted weathered warm-cedar timber slat park bench with gently tilted backrest and curved armrest sides, subtle fine cocoa-ink wood grain and quiet pale ochre wash (matches the wooden bench icon in reference, NO grass disc underneath).
+
+4) id: "FURN-03_reading_desk"
+Background: Completely flat solid uniform chroma-key NEON MAGENTA (#E040FB).
+Subject: Cozy handcrafted warm wooden reading desk/writing table in 3/4 oblique view. Smooth walnut-ochre plank tabletop with gently tapered legs; resting calmly on top are one open blank raw-linen sketchbook (NO readable text, just faint minimal ink sketch lines), a small rounded river-pebble paperweight, and a tiny muted terracotta ceramic cup.
+
+When all 4 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"DECOR-05_lantern","path":"..."},{"id":"FURN-05_aquarium","path":"..."},{"id":"FURN-01_bench","path":"..."},{"id":"FURN-03_reading_desk","path":"..."}]

@@ -1,0 +1,28 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO labels/banners/frames.
+- CRITICAL EYE RULE (D-033): ALL creatures and fish MUST have ONLY tiny soft glowing WARM GOLD (or pale cyan for frost fish) round dot eyes. NO dark black pupils, NO irises, NO cartoon mouths.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 5 separate high-resolution images sequentially (each 1:1 square, single centered creature in graceful 3/4 view on completely flat solid uniform chroma-key NEON GREEN #00E676 with generous margin):
+
+1) id: "CREA-07_sky_mount"
+Subject: Giant serene wind-riding sky crane mount with wide cloud-soft cream and mist slate-blue wings, gentle natural concave feathered saddle area along back (STRICTLY NO leather saddle, NO reins, NO harness), tiny warm-gold dot eyes.
+
+2) id: "CREA-08_pond_koi"
+Subject: Plump gentle wild ornamental koi fish in horizontal 3/4 swimming pose, muted terracotta-rust, raw linen cream, and soft charcoal watercolor ink patches with flowing ribbon tail, tiny warm-gold dot eyes.
+
+3) id: "CREA-09_winged_fish"
+Subject: Graceful sky-evolved winged koi fish soaring gently in 3/4 view, streamlined cream and pale mist-blue body with broad translucent watercolor wing-fins, tiny warm-gold dot eyes.
+
+4) id: "CREA-10_frost_fish_form"
+Subject: Frost-evolved serene ice fish in horizontal 3/4 view, pale frosty mist-blue body with delicate snowflake-edged translucent fins and faint ice star forehead mark, tiny pale-cyan dot eyes.
+
+5) id: "CREA-11_sky_bird_flock"
+Subject: Trio of minimalist serene white-and-ochre-tipped small sky birds soaring softly together at varied graceful wing angles (clean cluster, wide green margin), tiny warm-gold dot eyes.
+
+When all 5 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"CREA-07_sky_mount","path":"..."},{"id":"CREA-08_pond_koi","path":"..."},{"id":"CREA-09_winged_fish","path":"..."},{"id":"CREA-10_frost_fish_form","path":"..."},{"id":"CREA-11_sky_bird_flock","path":"..."}]

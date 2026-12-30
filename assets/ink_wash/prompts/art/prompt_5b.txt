@@ -1,0 +1,33 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 7 separate high-resolution images sequentially (each 1:1 square, single centered subject on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "FLUID-01_stone_spring_basin"
+Subject: Natural stacked rounded blue-grey stone spring water basin brimming calmly with clear pale mist-blue water (zero metal faucet/pipes).
+
+2) id: "FLUID-02_bamboo_spout"
+Subject: Rustic morning-dew bamboo water spout angled slightly forward on a crossed twin wooden branch stand, soft clear droplet at tip.
+
+3) id: "FLUID-03_terracotta_pitcher"
+Subject: Small slightly tilted mossy muted-terracotta clay pouring pitcher nestled on two small smooth grey pebbles.
+
+4) id: "PROP-01_moss_stone_01"
+Subject: Portable hand-sized rounded smooth blue-grey river stone topped with a tiny soft tuft of muted sage moss.
+
+5) id: "PROP-02_driftwood_01"
+Subject: Gently curved weathered pale tan-brown hollow driftwood log fragment with smooth bark ink grain.
+
+6) id: "PROP-03_stone_lantern_01"
+Subject: Small rustic outdoor mossy garden stone lantern with rounded stone cap lid and tiny faint warm candle dot inside.
+
+7) id: "PROP-04_wild_planter_01"
+Subject: Simple weathered terracotta clay pot holding 5 wild muted sage meadow leaf sprigs (no fancy trim).
+
+When all 7 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FLUID-01_stone_spring_basin","path":"..."},{"id":"FLUID-02_bamboo_spout","path":"..."},{"id":"FLUID-03_terracotta_pitcher","path":"..."},{"id":"PROP-01_moss_stone_01","path":"..."},{"id":"PROP-02_driftwood_01","path":"..."},{"id":"PROP-03_stone_lantern_01","path":"..."},{"id":"PROP-04_wild_planter_01","path":"..."}]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="60" viewBox="0 0 108 60">
+ <defs>
+  <linearGradient id="wash" x2="0" y2="1">
+   <stop stop-color="#7595a4"/><stop offset=".46" stop-color="#d4e6df"/><stop offset=".86" stop-color="#fffdf1"/>
+  </linearGradient>
+ </defs>
+ <g stroke="#49392e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#a7c9ca" d="M31 20Q46 6 61 9L56 21M47 41L58 52Q59 46 65 39M73 31Q87 14 102 13L93 29L101 44Q87 44 73 31Z"/>
+  <path fill="url(#wash)" d="M9 32Q22 14 42 16Q59 16 76 27Q80 29 83 25L82 34Q76 32 70 36Q30 56 9 32Z"/>
+  <path fill="#97babe" d="M39 34Q46 30 56 34Q48 43 41 40Z"/>
+  <path stroke-width="1.25" fill="none" d="M11 34L16 33M33 25Q37 34 30 38M86 25L95 18M86 34L95 39"/>
+  <path fill="#fffff6" stroke="none" d="M30 21Q51 15 69 27L49 23ZM62 28L65 30L62 33L59 30ZM46 25L49 28L46 30L43 28Z"/>
+  <path fill="#fff2b3" stroke="#99723c" stroke-width="1.1" d="M76 4Q77 11 83 12Q77 13 76 19Q75 13 69 12Q75 11 76 4Z"/>
+  <circle cx="24" cy="29" r="4.7" fill="#fff1be" stroke-width="1.3"/>
+  <circle cx="23" cy="29" r="2.8" fill="#392d29" stroke="none"/>
+  <circle cx="22" cy="28" r="1" fill="#fffbee" stroke="none"/>
+ </g>
+</svg>

@@ -1,0 +1,121 @@
+{
+ "isles": [
+  {
+   "id": "wetland",
+   "center": [
+    290.0,
+    -8.0,
+    -250.0
+   ],
+   "radius": 54.0,
+   "turf": 24,
+   "parts": [
+    "fall",
+    "far_green",
+    "far_land",
+    "green",
+    "ground",
+    "rocks",
+    "water"
+   ],
+   "landing": [
+    -21.32,
+    3.428,
+    -14.82
+   ],
+   "lake": {
+    "radius": 17.0,
+    "depth": 4.5
+   },
+   "fall_dir": [
+    0.8199999928474426,
+    0,
+    0.5699999928474426
+   ]
+  },
+  {
+   "id": "windland",
+   "center": [
+    30.0,
+    62.0,
+    -420.0
+   ],
+   "radius": 44.0,
+   "turf": 16,
+   "parts": [
+    "far_green",
+    "far_land",
+    "green",
+    "ground",
+    "rocks"
+   ],
+   "landing": [
+    8.0,
+    1.096,
+    27.0
+   ]
+  },
+  {
+   "id": "caveland",
+   "center": [
+    -170.0,
+    -16.0,
+    360.0
+   ],
+   "radius": 48.0,
+   "turf": 19,
+   "parts": [
+    "far_green",
+    "far_land",
+    "glow",
+    "green",
+    "ground",
+    "rocks"
+   ],
+   "landing": [
+    0.0,
+    0.981,
+    30.0
+   ],
+   "tunnel": [
+    [
+     0.0,
+     2.0,
+     21.0
+    ],
+    [
+     0.0,
+     2.0,
+     -21.0
+    ]
+   ]
+  },
+  {
+   "id": "coldland",
+   "center": [
+    330.0,
+    40.0,
+    240.0
+   ],
+   "radius": 46.0,
+   "turf": 16,
+   "parts": [
+    "far_green",
+    "far_land",
+    "green",
+    "ground",
+    "rocks"
+   ],
+   "landing": [
+    -8.0,
+    2.09,
+    22.0
+   ],
+   "pond": [
+    8.0,
+    1.1,
+    -4.0
+   ]
+  }
+ ]
+}

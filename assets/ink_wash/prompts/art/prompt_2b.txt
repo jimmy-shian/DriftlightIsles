@@ -1,0 +1,24 @@
+Use the attached reference image ONLY for its art technique and color palette: Direction B Japanese fountain-pen ink-wash watercolor storybook illustration.
+STRICT STYLE RULES (apply to EVERY image generated):
+- Delicate sepia-cocoa fountain-pen ink outlines (#3D322A) with subtle organic hand-drawn line variation.
+- Low-saturation mineral watercolor flat washes with soft paper grain: sage green (#7C9274), raw linen cream (#E8DECE), muted terracotta (#B87A61), mist slate-blue (#72909E), pale ochre (#CFAF72).
+- 3/4 oblique top-down angle (~32 degrees). Soft warm diffused light from top-left 45 degrees; pale lavender-grey cool shading on bottom-right.
+- STRICTLY NO 3D render/clay/plastic/glossy highlights, NO pure black outlines, NO baked cast ground shadows, NO grass disc patches underneath, NO text/labels/UI frames.
+- Do NOT run shell commands and do NOT copy/move files.
+
+Generate 4 separate high-resolution images sequentially (each 1:1 square, single centered piece of cozy handcrafted furniture on completely flat solid uniform chroma-key NEON MAGENTA #E040FB with generous margin):
+
+1) id: "FURN-02_bed"
+Subject: Cozy handcrafted low wooden frame bed topped with plump raw-linen cream woven quilt (#E8DECE), muted mist-sage folded throw blanket, and two soft rounded pillows.
+
+2) id: "FURN-04_dining_table"
+Subject: Simple round warm-cedar wooden dining table with gently curved sturdy pedestal legs, empty except for a tiny matte cream ceramic bud vase with one sage sprig.
+
+3) id: "FURN-01_chair"
+Subject: Cozy handcrafted single warm-wood dining chair with gently arched slat back and pale woven rush seat cushion.
+
+4) id: "FURN-08_display_shelf"
+Subject: Tall open multi-tier warm timber display shelf holding two tiny pale ceramic vases, one small rolled linen scroll, and one smooth pale river pebble (sparse peaceful storybook display).
+
+When all 4 images are generated, output ONLY a valid JSON array with exact generated file paths, nothing else:
+[{"id":"FURN-02_bed","path":"..."},{"id":"FURN-04_dining_table","path":"..."},{"id":"FURN-01_chair","path":"..."},{"id":"FURN-08_display_shelf","path":"..."}]
