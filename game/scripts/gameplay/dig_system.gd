@@ -220,7 +220,7 @@ func _strike_shape() -> void:
 		game.hud.toast("把%s填回去了" % ItemCatalog.label(used), 1.4)
 		filled.emit()
 	game.build.ground_changed(_at, ShapeIsle.PATCH + 1.0)
-	game.save.call_deferred()
+	game.request_save()
 
 
 func export_state() -> Dictionary:
@@ -559,7 +559,7 @@ func _strike() -> void:
 				game.sfx.play("catch")
 				game.hud.toast("採到%s，收進背包了" % OreNodes.KINDS[kind]["label"], 1.8)
 				mined.emit(kind)
-				game.save.call_deferred()
+				game.request_save()
 
 
 func _strike_dig() -> void:
@@ -583,7 +583,7 @@ func _strike_dig() -> void:
 		game.sfx.play("chink")
 	game.hud.toast(text, 1.6)
 	dug.emit(kind)
-	game.save.call_deferred()
+	game.request_save()
 
 
 func _strike_fill() -> void:
@@ -608,7 +608,7 @@ func _strike_fill() -> void:
 	game.sfx.play("dig")
 	game.hud.toast("把%s填回去了" % EARTHS[earth], 1.4)
 	filled.emit()
-	game.save.call_deferred()
+	game.request_save()
 
 
 func _isle() -> String:

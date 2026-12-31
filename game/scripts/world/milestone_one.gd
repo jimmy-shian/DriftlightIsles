@@ -63,7 +63,7 @@ func _ready() -> void:
 
 func _on_world_replaced() -> void:
 	if get_tree().current_scene == self:
-		get_tree().reload_current_scene.call_deferred()
+		get_tree().change_scene_to_file.call_deferred("res://scenes/boot/boot_screen.tscn")
 
 
 func _process(delta: float) -> void:

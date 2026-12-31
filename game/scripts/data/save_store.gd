@@ -7,6 +7,13 @@ const DEFAULT_PATH: String = "user://driftlight_save.json"
 const VERSION: int = 1
 const SNAPSHOT_SLOTS: int = 3
 const SNAPSHOT_SECONDS: float = 300.0
+const PACK_MARK: String = "DLB1"
+const PACK_HEAD: int = 40
+const PACK_FROM: int = 4096
+const PACK_LIMIT: int = 128 * 1024 * 1024
+
+static var _known: Dictionary = {}
+static var _gate := Mutex.new()
 
 
 static func version_of(data: Dictionary) -> int:
@@ -24,7 +31,7 @@ static func migrate(data: Dictionary) -> Dictionary:
 
 
 static func save_to(path: String, data: Dictionary) -> bool:
-	if path.is_empty() or not _finite_tree(data):
+	if path.is_empty() or not _valid(data) or not _finite_tree(data):
 		return false
 	var base_dir: String = _absolute(path).get_base_dir()
 	if not base_dir.is_empty():
@@ -38,14 +45,17 @@ static func save_to(path: String, data: Dictionary) -> bool:
 		if pending is Dictionary:
 			if version_of(pending) > VERSION or DirAccess.rename_absolute(_absolute(tmp_path), _absolute(path)) != OK:
 				return false
-	var current: Variant = _read_json_dict(path)
-	if current is Dictionary and version_of(current) > VERSION:
-		return false
+	var sound: bool = _trusted(path)
+	if not sound:
+		var current: Variant = _read_json_dict(path)
+		if current is Dictionary and version_of(current) > VERSION:
+			return false
+		sound = current is Dictionary
 	if not _write_checked(tmp_path, JSON.stringify(data, "", true, true)):
 		return false
 	var rotated: bool = false
 	if FileAccess.file_exists(path):
-		if current is Dictionary:
+		if sound:
 			if DirAccess.rename_absolute(_absolute(path), _absolute(bak_path)) != OK:
 				DirAccess.remove_absolute(_absolute(tmp_path))
 				return false
@@ -57,6 +67,7 @@ static func save_to(path: String, data: Dictionary) -> bool:
 		if rotated and not FileAccess.file_exists(path):
 			DirAccess.copy_absolute(_absolute(bak_path), _absolute(path))
 		return false
+	_trust(path)
 	return true
 
 
@@ -139,9 +150,9 @@ static func snapshot(path: String, interval: float = SNAPSHOT_SECONDS) -> bool:
 	var kept: PackedStringArray = snapshots(path)
 	var now: float = Time.get_unix_time_from_system()
 	for recent: String in kept:
-		if absf(now - FileAccess.get_modified_time(recent)) < interval and _read_json_dict(recent) is Dictionary:
+		if absf(now - FileAccess.get_modified_time(recent)) < interval and _readable(recent):
 			return false
-	if not _read_json_dict(path) is Dictionary:
+	if not _readable(path):
 		return false
 	var slot: String = kept[kept.size() - 1] if kept.size() >= SNAPSHOT_SLOTS else ""
 	if slot.is_empty():
@@ -149,20 +160,90 @@ static func snapshot(path: String, interval: float = SNAPSHOT_SECONDS) -> bool:
 			slot = "%s.snap%d" % [path, i + 1]
 			if not FileAccess.file_exists(slot):
 				break
-	if not _write_checked(slot + ".tmp", FileAccess.get_file_as_string(path)):
+	if not _write_bytes(slot + ".tmp", FileAccess.get_file_as_bytes(path)):
 		return false
-	return DirAccess.rename_absolute(_absolute(slot + ".tmp"), _absolute(slot)) == OK
+	if DirAccess.rename_absolute(_absolute(slot + ".tmp"), _absolute(slot)) != OK:
+		return false
+	_trust(slot)
+	return true
+
+
+static func _trust(path: String) -> void:
+	var mark: Array = [FileAccess.get_modified_time(path), FileAccess.get_size(path)]
+	_gate.lock()
+	_known[path] = mark
+	_gate.unlock()
+
+
+static func _trusted(path: String) -> bool:
+	_gate.lock()
+	var mark: Variant = _known.get(path)
+	_gate.unlock()
+	return mark is Array and FileAccess.file_exists(path) and mark == [FileAccess.get_modified_time(path), FileAccess.get_size(path)]
+
+
+static func _readable(path: String) -> bool:
+	if _trusted(path):
+		return true
+	if not _read_json_dict(path) is Dictionary:
+		return false
+	_trust(path)
+	return true
+
+
+static func _packed(payload: String) -> PackedByteArray:
+	var parser := JSON.new()
+	if parser.parse(payload) != OK:
+		return PackedByteArray()
+	var plain: PackedByteArray = payload.to_utf8_buffer()
+	if plain.size() < PACK_FROM:
+		return plain
+	var raw: PackedByteArray = var_to_bytes(parser.data)
+	if raw.size() > PACK_LIMIT:
+		return plain
+	var body: PackedByteArray = raw.compress(FileAccess.COMPRESSION_ZSTD)
+	var made: PackedByteArray = PACK_MARK.to_ascii_buffer()
+	made.resize(8)
+	made.encode_u32(4, raw.size())
+	made.append_array(_digest(body))
+	made.append_array(body)
+	return made
+
+
+static func _is_packed(bytes: PackedByteArray) -> bool:
+	return bytes.size() > PACK_HEAD and bytes.slice(0, 4) == PACK_MARK.to_ascii_buffer()
+
+
+static func _unpacked(bytes: PackedByteArray) -> Variant:
+	var size: int = bytes.decode_u32(4)
+	var body: PackedByteArray = bytes.slice(PACK_HEAD)
+	if size > PACK_LIMIT or _digest(body) != bytes.slice(8, PACK_HEAD):
+		return null
+	return bytes_to_var(body.decompress(size, FileAccess.COMPRESSION_ZSTD))
+
+
+static func _digest(bytes: PackedByteArray) -> PackedByteArray:
+	var hasher := HashingContext.new()
+	hasher.start(HashingContext.HASH_SHA256)
+	hasher.update(bytes)
+	return hasher.finish()
 
 
 static func _write_checked(path: String, payload: String) -> bool:
+	return _write_bytes(path, _packed(payload))
+
+
+static func _write_bytes(path: String, payload: PackedByteArray) -> bool:
+	if payload.is_empty():
+		return false
 	var file: FileAccess = FileAccess.open(path, FileAccess.WRITE)
 	if file == null:
 		return false
-	var wrote: bool = file.store_string(payload)
+	var wrote: bool = file.store_buffer(payload)
 	file.flush()
 	wrote = wrote and file.get_error() == OK
 	file.close()
-	if wrote and FileAccess.get_file_as_string(path) == payload and _read_json_dict(path) is Dictionary:
+	if wrote and FileAccess.get_file_as_bytes(path) == payload:
 		return true
 	if FileAccess.file_exists(path):
 		DirAccess.remove_absolute(_absolute(path))
@@ -190,20 +271,26 @@ static func _finite_tree(value: Variant) -> bool:
 static func _read_json_dict(path: String) -> Variant:
 	if not FileAccess.file_exists(path):
 		return null
-	var text: String = FileAccess.get_file_as_string(path)
+	var bytes: PackedByteArray = FileAccess.get_file_as_bytes(path)
+	if _is_packed(bytes):
+		var made: Variant = _unpacked(bytes)
+		return made if made is Dictionary and _valid(made) else null
+	var text: String = bytes.get_string_from_utf8()
 	if text.is_empty():
 		return null
 	var parser: JSON = JSON.new()
 	if parser.parse(text) != OK:
 		return null
-	if not parser.data is Dictionary or parser.data.is_empty():
+	if not parser.data is Dictionary or not _valid(parser.data):
 		return null
-	var version: Variant = parser.data.get("version", 0)
-	if not (version is int or version is float) or not is_finite(version) or version < 0 or floorf(version) != version:
-		return null
-	if version <= VERSION and not _finite_tree(parser.data):
+	if version_of(parser.data) <= VERSION and not _finite_tree(parser.data):
 		return null
 	return parser.data
+
+
+static func _valid(data: Dictionary) -> bool:
+	var version: Variant = data.get("version", 0)
+	return not data.is_empty() and is_number(version) and version >= 0 and floorf(version) == version
 
 
 static func is_number(value: Variant) -> bool:

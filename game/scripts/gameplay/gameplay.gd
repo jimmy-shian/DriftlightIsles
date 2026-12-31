@@ -33,13 +33,17 @@ var life: LifeSystem
 var shape: ShapeIsle
 
 const POOL_AT: Vector3 = WaterBody.SKY_POOL_AT
-const SAVE_INTERVAL: float = 20.0
+const SAVE_INTERVAL: float = 60.0
+const SAVE_QUIET: int = 1500
+const SAVE_LATEST: int = 5000
+const SAVE_REST: int = 3000
 const CUT_VIEW: float = 0.6
-const SAVE_RETRY: float = 10.0
+const SAVE_RETRY: float = 30.0
 const SAVE_MOVED: float = 1.0
 const SOFT_EDGE: float = 60.0
 const SAVE_WARNING: String = "尚未保存，後續修改可能遺失。請檢查可用空間，再從選單重試保存。"
 
+const SAVE_ASK: String = "目前無法保存，可能是儲存空間不足。\n現在的修改無法保證保存，重新開啟時可能回到最後一份有效存檔。\n是否要先離開遊戲，釋放儲存空間？"
 const SAVE_LOCKED: String = "這份存檔來自較新版本的遊戲，這次遊玩不會保存。請更新遊戲後再開啟，原本的存檔沒有更動"
 const SAVE_UNSAFE: String = "存檔讀取失敗，也無法備份原檔，這次遊玩不會保存。請先清出儲存空間再重新開啟"
 const SAVE_LOST: String = "存檔損壞，已從新的世界開始。損壞檔案的副本已保留。"
@@ -59,6 +63,14 @@ var snapshot_seconds: float = SaveStore.SNAPSHOT_SECONDS
 
 var _save_wait: float = SAVE_INTERVAL
 var _saved_at: Vector3 = Vector3.INF
+var _asked_since: int = -1
+var _asked_last: int = 0
+var _wrote_at: int = -SAVE_REST
+var _task: int = -1
+var _task_done: Array[bool] = []
+var _task_state: Dictionary = {}
+var _task_at: Vector3 = Vector3.INF
+var _told: bool = false
 var _warning: CanvasLayer
 var _raw: Dictionary = {}
 var _kept: Dictionary = {}
@@ -162,7 +174,7 @@ func _ready() -> void:
 	hud._settings_panel.cleanup_requested.connect(_show_cleanup)
 	hud._settings_panel.cleanup_confirmed.connect(clear_backups)
 	player.sky_edge_changed.connect(_on_sky_edge)
-	build.changed.connect(save)
+	build.changed.connect(request_save)
 	build.cut_started.connect(_on_cut_started)
 	build.placed_piece.connect(sfx.play.bind("place"))
 	build.removed_piece.connect(sfx.play.bind("remove"))
@@ -170,7 +182,7 @@ func _ready() -> void:
 	build.undone.connect(sfx.play.bind("undo"))
 	sfx.watch(hud)
 	_listen_steps()
-	hud.save_requested.connect(save)
+	hud.save_requested.connect(request_save)
 	settings.changed.connect(_apply_setting)
 	for key: String in GameSettings.DEFAULTS:
 		_apply_setting(key)
@@ -340,10 +352,15 @@ func _update_surroundings() -> void:
 func _process(delta: float) -> void:
 	_feed_blocks()
 	_save_wait -= delta
+	if _task != -1 and WorkerThreadPool.is_task_completed(_task):
+		_settle()
+	var now: int = Time.get_ticks_msec()
+	if _asked_since >= 0 and _task == -1 and not save_failed and (now - _asked_last >= SAVE_QUIET or now - _asked_since >= SAVE_LATEST):
+		_save_later()
 	if _save_wait <= 0.0:
 		_save_wait = SAVE_INTERVAL
 		if save_failed or dig.water_changed or not _saved_at.is_finite() or player.global_position.distance_to(_saved_at) > SAVE_MOVED:
-			save()
+			_save_later()
 	ShaderFeed.send("player_position", player.global_position)
 	_zone_wait -= delta
 	if _zone_wait <= 0.0:
@@ -359,31 +376,122 @@ func _hint(id: String, touch_text: String, key_text: String, seconds: float = 4.
 	hints.show_hint(id, touch_text if DisplayServer.is_touchscreen_available() else key_text, seconds)
 
 
+func request_save() -> void:
+	_asked_last = Time.get_ticks_msec()
+	if _asked_since < 0:
+		_asked_since = _asked_last
+
+
 func save() -> bool:
-	if not persist:
-		return true
-	if not _restored:
+	_settle()
+	if not _can_save():
+		return not persist
+	_feed_blocks()
+	var at: Vector3 = player.global_position
+	var state: Dictionary = export_world().duplicate(true)
+	_asked_since = -1
+	dig.water_changed = false
+	return _saved(_write_world(save_path, state, snapshot_seconds), state, at)
+
+
+func _can_save() -> bool:
+	if not persist or not _restored:
 		return false
 	if save_locked:
 		save_failed = true
 		_save_wait = SAVE_RETRY
 		_warning.visible = true
 		return false
+	return true
+
+
+func _save_later() -> void:
+	_settle()
+	if not _can_save():
+		_asked_since = -1
+		return
 	_feed_blocks()
-	var at: Vector3 = player.global_position
-	var state: Dictionary = export_world()
-	var done: bool = SaveStore.save_to(save_path, state)
+	_task_at = player.global_position
+	_task_state = export_world().duplicate(true)
+	_asked_since = -1
+	_save_wait = SAVE_INTERVAL
+	dig.water_changed = false
+	var state: Dictionary = _task_state
+	var path: String = save_path
+	var seconds: float = snapshot_seconds
+	var answer: Array[bool] = [false]
+	_task_done = answer
+	_task = WorkerThreadPool.add_task(func() -> void: answer[0] = _write_world(path, state, seconds), false, "save world")
+
+
+func _settle() -> void:
+	if _task == -1:
+		return
+	WorkerThreadPool.wait_for_task_completion(_task)
+	_task = -1
+	var state: Dictionary = _task_state
+	_task_state = {}
+	_saved(_task_done[0], state, _task_at)
+
+
+static func _write_world(path: String, state: Dictionary, seconds: float) -> bool:
+	if not SaveStore.save_to(path, state):
+		return false
+	SaveStore.snapshot(path, seconds)
+	return true
+
+
+func _saved(done: bool, state: Dictionary, at: Vector3) -> bool:
 	if done:
-		_raw = state.duplicate(true)
-		SaveStore.snapshot(save_path, snapshot_seconds)
-		dig.water_changed = false
+		_raw = state
 		_saved_at = at
+		_wrote_at = Time.get_ticks_msec()
+		_told = false
 		if save_failed:
 			hud.toast("已恢復保存", 2.4, "save_verify")
+	else:
+		dig.water_changed = true
 	save_failed = not done
 	_save_wait = SAVE_INTERVAL if done else SAVE_RETRY
 	_warning.visible = save_failed
+	if save_failed and not _told and hud._menu != null and not hud._menu.visible:
+		_told = true
+		_ask_leave.call_deferred()
 	return done
+
+
+func _ask_leave() -> void:
+	if not save_failed or has_node("SaveAsk"):
+		return
+	var dialog := ConfirmationDialog.new()
+	dialog.name = "SaveAsk"
+	dialog.title = "尚未保存"
+	dialog.dialog_text = SAVE_ASK
+	dialog.ok_button_text = "離開遊戲"
+	dialog.cancel_button_text = "繼續遊玩"
+	var retry: Button = dialog.add_button("重試保存", true, "retry")
+	retry.custom_minimum_size.y = 72.0
+	dialog.get_ok_button().custom_minimum_size.y = 72.0
+	dialog.get_cancel_button().custom_minimum_size.y = 72.0
+	dialog.dialog_autowrap = true
+	dialog.theme = SoftTheme.theme()
+	dialog.min_size = Vector2i(680, 300)
+	dialog.exclusive = false
+	add_child(dialog)
+	dialog.confirmed.connect(func() -> void:
+		save()
+		hud._menu._quit())
+	dialog.custom_action.connect(func(_action: StringName) -> void:
+		if save():
+			dialog.queue_free())
+	dialog.canceled.connect(dialog.queue_free)
+	dialog.popup_centered()
+
+
+func _exit_tree() -> void:
+	if _task != -1:
+		WorkerThreadPool.wait_for_task_completion(_task)
+		_task = -1
 
 
 func export_world() -> Dictionary:
@@ -444,7 +552,7 @@ func stock_home(id: String) -> bool:
 	if not fishing.stock_home(id):
 		return false
 	sfx.play("escape")
-	save()
+	request_save()
 	return true
 
 
@@ -454,7 +562,7 @@ func travel(id: String) -> bool:
 	fishing.cancel()
 	build.set_active(false)
 	land_safely(travel_points.point_of(id))
-	save()
+	request_save()
 	return true
 
 
@@ -479,7 +587,7 @@ func _make_exploration() -> void:
 	stories.name = "Stories"
 	stories.setup(self)
 	add_child(stories)
-	stories.changed.connect(save, CONNECT_DEFERRED)
+	stories.changed.connect(request_save)
 	dig = DigSystem.new()
 	dig.name = "Dig"
 	dig.setup(self)
@@ -512,17 +620,17 @@ func _wildlife() -> Wildlife:
 
 func _on_discovered(_id: String, title: String) -> void:
 	hud.toast("發現：" + title)
-	save.call_deferred()
+	request_save()
 
 
 func _on_gathered(kind: String) -> void:
 	sfx.play("catch")
 	hud.toast("撿到%s，收進背包了" % ItemCatalog.label(kind), 1.6)
-	save.call_deferred()
+	request_save()
 
 
 func _on_held_changed(_id: String) -> void:
-	save.call_deferred()
+	request_save()
 
 
 func _on_stranded(stage: Player.Stranded) -> void:
@@ -651,9 +759,11 @@ func _on_import_beside() -> void:
 
 
 func _show_worlds(focus_path: String = "") -> void:
+	_settle()
 	var rows: Array[Dictionary] = WorldShelf.rows(main_path)
 	for row: Dictionary in rows:
 		row["active"] = row["path"] == save_path
+	rows.append_array(WorldShelf.archives(main_path))
 	hud._settings_panel.show_worlds(rows, focus_path)
 
 
@@ -663,6 +773,12 @@ func switch_world(path: String) -> bool:
 	if not save_locked and not save():
 		hud._settings_panel.show_notice("目前的世界尚未保存，沒有切換")
 		return false
+	if path.get_file().contains(WorldShelf.ARCHIVE_TAG):
+		var made: Dictionary = WorldShelf.revive(main_path, path)
+		if made["error"] != "":
+			hud._settings_panel.show_notice("無法還原這份備份，目前的世界沒有變動")
+			return false
+		path = made["path"]
 	if not WorldShelf.activate(main_path, path):
 		hud._settings_panel.show_notice("無法切換到這個世界")
 		return false
@@ -672,6 +788,7 @@ func switch_world(path: String) -> bool:
 
 
 func _show_cleanup() -> void:
+	_settle()
 	hud._settings_panel.show_cleanup(SaveCleanup.scan(main_path))
 
 
@@ -942,5 +1059,5 @@ func _notification(what: int) -> void:
 	elif what == NOTIFICATION_APPLICATION_RESUMED or what == NOTIFICATION_APPLICATION_FOCUS_IN:
 		_picking = false
 	elif what == NOTIFICATION_APPLICATION_PAUSED or what == NOTIFICATION_APPLICATION_FOCUS_OUT:
-		if is_node_ready():
+		if is_node_ready() and (_asked_since >= 0 or _task != -1 or save_failed or Time.get_ticks_msec() - _wrote_at > SAVE_REST):
 			save()

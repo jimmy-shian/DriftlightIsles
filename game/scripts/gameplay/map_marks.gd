@@ -294,4 +294,4 @@ func _inside(at: Vector3) -> bool:
 func _touched() -> void:
 	changed.emit()
 	if game != null:
-		game.call_deferred("save")
+		game.request_save()

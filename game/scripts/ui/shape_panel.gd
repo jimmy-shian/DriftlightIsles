@@ -143,7 +143,7 @@ func _snap() -> void:
 	var done: bool = isle.snap()
 	refresh()
 	_say("已建立快照" if done else "無法建立快照")
-	game.save()
+	game.request_save()
 
 
 func _preview() -> void:
@@ -165,11 +165,11 @@ func _restore() -> void:
 	var why: String = isle.restore(_plan)
 	refresh()
 	_say("已還原" if why == "" else why)
-	game.save()
+	game.request_save()
 
 
 func _take_back() -> void:
 	var why: String = isle.take_back()
 	refresh()
 	_say("已取消還原" if why == "" else why)
-	game.save()
+	game.request_save()

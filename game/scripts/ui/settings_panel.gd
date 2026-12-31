@@ -286,9 +286,11 @@ func _turn_worlds(step: int) -> void:
 		var identity := str(entry["world_id"])
 		if title.is_empty() or (not identity.is_empty() and (title == identity or title == _short(identity))):
 			title = "世界 %d" % (at + 1)
+		if entry.get("archived", false):
+			detail = "匯入前的備份　" + detail
 		_world_labels[i].text = "%s\n%s" % [title, detail]
 		SoftTheme.mark(world_buttons[i], entry["active"])
-		world_buttons[i].text = "使用中" if entry["active"] else "切換"
+		world_buttons[i].text = "使用中" if entry["active"] else "還原" if entry.get("archived", false) else "切換"
 		world_buttons[i].disabled = entry["active"] or not entry["readable"]
 		world_buttons[i].add_theme_color_override("font_disabled_color", SoftTheme.PINE if entry["active"] else Color(SoftTheme.INK, 0.45))
 

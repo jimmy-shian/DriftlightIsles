@@ -107,6 +107,18 @@ static func theme() -> Theme:
 		result.set_stylebox(&"scroll", bar, rail)
 		for state: StringName in [&"grabber", &"grabber_highlight", &"grabber_pressed"]:
 			result.set_stylebox(state, bar, groove(Color(SAGE, 0.76)))
+	var sheet: StyleBoxFlat = groove(LIGHT, 0)
+	sheet.set_content_margin_all(20.0)
+	result.set_stylebox(&"panel", &"AcceptDialog", sheet)
+	for state: StringName in [&"embedded_border", &"embedded_unfocused_border"]:
+		var frame: StyleBoxFlat = groove(LIGHT, 10)
+		frame.set_expand_margin_all(12.0)
+		frame.expand_margin_top = 48.0
+		result.set_stylebox(state, &"Window", frame)
+	result.set_color(&"title_color", &"Window", NIGHT)
+	var blank := ImageTexture.create_from_image(Image.create_empty(2, 2, false, Image.FORMAT_RGBA8))
+	for state: StringName in [&"close", &"close_pressed"]:
+		result.set_icon(state, &"Window", blank)
 	return result
 
 

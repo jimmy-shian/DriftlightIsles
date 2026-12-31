@@ -24,7 +24,11 @@ func _run() -> void:
 	await _damaged()
 	await _versions()
 	_wipe()
-	_check("every section finished", _finished == 5, _finished)
+	_pack()
+	_wipe()
+	await _later()
+	_wipe()
+	_check("every section finished", _finished == 7, _finished)
 	print("TEST_SAVE_SAFETY ", "PASSED" if _failures == 0 else "FAILED %d" % _failures)
 	quit(mini(_failures, 1))
 
@@ -185,6 +189,85 @@ func _versions() -> void:
 	_write(SAVE + ".bak", older)
 	await _open()
 	_check("遷移備份時完整保留真正讀入的舊版", _kept("v0") == [older] and int(_game.fishing.bag.get("fish_1", 0)) == 8)
+	await _close()
+	_finished += 1
+
+
+func _pack() -> void:
+	var rows: Array = []
+	for i: int in 400:
+		rows.append({"id": "bench", "x": i * 0.7312345, "note": "木椅%d" % i, "turn": i})
+	var world: Dictionary = {"version": 1, "n": 1, "build": rows}
+	var plain: Dictionary = JSON.parse_string(JSON.stringify(world, "", true, true))
+	_check("大型世界壓縮保存且內容不變", SaveStore.save_to(SAVE, world) and SaveStore.load_from(SAVE) == plain)
+	_check("壓縮後不到原本三成", FileAccess.get_size(SAVE) * 10 < JSON.stringify(world, "", true, true).to_utf8_buffer().size() * 3, FileAccess.get_size(SAVE))
+	world["n"] = 2
+	SaveStore.save_to(SAVE, world)
+	var bytes: PackedByteArray = FileAccess.get_file_as_bytes(SAVE)
+	bytes[bytes.size() >> 1] ^= 1
+	var file := FileAccess.open(SAVE, FileAccess.WRITE)
+	file.store_buffer(bytes)
+	file.close()
+	var report: Dictionary = SaveStore.open(SAVE)
+	_check("壓縮檔壞一個位元也能發現並改用備份", report["source"] == SaveStore.Source.BACKUP and int(report["data"]["n"]) == 1, report["source"])
+	_write(SAVE, JSON.stringify(world))
+	_check("舊的純文字存檔仍可讀取", SaveStore.load_from(SAVE) == JSON.parse_string(JSON.stringify(world)))
+	_check("無法還原的字元不會寫壞存檔", not SaveStore.save_to(SAVE, {"version": 1, "a": char(11)}) and int(SaveStore.load_from(SAVE)["n"]) == 2)
+	_finished += 1
+
+
+func _later() -> void:
+	await _open()
+	_game.save()
+	var before: String = FileAccess.get_sha256(SAVE)
+	_game.fishing.bag["fish_1"] = 11
+	for i: int in 30:
+		_game.request_save()
+		await process_frame
+	_check("連續操作先合併，不逐次寫入", FileAccess.get_sha256(SAVE) == before)
+	var from: int = Time.get_ticks_msec()
+	while Time.get_ticks_msec() - from < 15000 and (_game._asked_since >= 0 or _game._task != -1):
+		await process_frame
+	_check("停手後自動寫入", int(SaveStore.load_from(SAVE)["fish"].get("fish_1", 0)) == 11 and not _game.save_failed, Time.get_ticks_msec() - from)
+	_game.fishing.bag["fish_1"] = 12
+	_game._save_later()
+	_game.fishing.bag["fish_1"] = 13
+	_check("背景寫入途中直接保存，以最新內容為準", _game.save() and int(SaveStore.load_from(SAVE)["fish"]["fish_1"]) == 13)
+	before = FileAccess.get_sha256(SAVE)
+	_game.notification(Node.NOTIFICATION_APPLICATION_FOCUS_OUT)
+	_game.notification(Node.NOTIFICATION_APPLICATION_PAUSED)
+	_check("剛存過又切到背景不重複寫入", FileAccess.get_sha256(SAVE) == before)
+	_game.fishing.bag["fish_1"] = 14
+	_game.request_save()
+	_game.notification(Node.NOTIFICATION_APPLICATION_PAUSED)
+	_check("切到背景時立即寫入未存的操作", int(SaveStore.load_from(SAVE)["fish"]["fish_1"]) == 14)
+	var good: String = _game.save_path
+	_write(DIR + "/wall", "x")
+	_game.save_path = DIR + "/wall/world.json"
+	_game._save_later()
+	_game._settle()
+	await process_frame
+	await process_frame
+	var ask: Node = _game.get_node_or_null("SaveAsk")
+	_check("背景保存失敗時詢問是否離開", _game.save_failed and ask is ConfirmationDialog and (ask as ConfirmationDialog).dialog_text.contains("是否要先離開遊戲"))
+	_game.save()
+	await process_frame
+	_check("同一次失敗不重複詢問", _game.find_children("SaveAsk*", "ConfirmationDialog", false, false).size() == 1)
+	var quits: Array = []
+	_game.hud._menu.quit_call = func() -> void: quits.append(true)
+	_game.save_path = good
+	(ask as ConfirmationDialog).custom_action.emit(&"retry")
+	await process_frame
+	await process_frame
+	_check("重試成功後關閉詢問", not _game.save_failed and not _game.has_node("SaveAsk") and quits.is_empty())
+	_game.save_path = DIR + "/wall/world.json"
+	_game.save()
+	await process_frame
+	await process_frame
+	(_game.get_node("SaveAsk") as ConfirmationDialog).confirmed.emit()
+	_check("選擇離開就離開遊戲", quits.size() == 1)
+	_game.save_path = good
+	_game.save()
 	await _close()
 	_finished += 1
 

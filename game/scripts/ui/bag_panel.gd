@@ -226,7 +226,7 @@ func toggle_hold(kind: String) -> void:
 func _turn_into(source: String) -> void:
 	if not game.inventory.convert(source).is_empty():
 		game.sfx.play("place")
-		game.save()
+		game.request_save()
 
 
 func _put_in_pond(id: String) -> void:

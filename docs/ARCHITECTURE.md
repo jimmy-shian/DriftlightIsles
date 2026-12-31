@@ -3,7 +3,7 @@
 ## 2026-12-27　五組功能的整合與存檔邊界
 
 - `Gameplay` 透過 `save_block` 群組呼叫 `save_key()`、`import_state(data)` 和 `export_state()`。目前有 `sky`、`blueprints`、`life`、`map_marks`、`story_events`。首次就緒或儲存前送入既有資料，各節點只接收一次。先匯出各區塊，讓生命系統完成結算，再擷取背包、家園魚與建物。頂層保留未知欄位，核心區塊另由 `SaveKeep` 合併未辨識的資料。
-- `SaveStore` 處理主檔、寫入中斷的暫存檔、備份和三個快照。舊版遷移與損毀救援都會保留來源，遇到較新的主檔會鎖定寫入。`SaveTransfer` 驗證外部備份格式、長度、內容及物件識別碼。確認匯入後，舊世界的自動復原候選移出輪替，另存原世界及新世界的首份快照。
+- `SaveStore` 處理主檔、寫入中斷的暫存檔、備份和三個快照；4 KB 以上以壓縮二進位加校驗碼保存。`Gameplay.request_save()` 合併操作並在背景寫入，`save()` 立即寫入並等待結果。舊版遷移與損毀救援都會保留來源，遇到較新的主檔會鎖定寫入。`SaveTransfer` 驗證外部備份格式、長度、內容及物件識別碼。確認匯入後，舊世界的自動復原候選移出輪替，另存原世界及新世界的首份快照。
 - `BuildSystem` 依 `BuildCatalog` 計算扣料，`Inventory` 批次更新。原型建材與成品零件以 `mats` 保存已付物件，藍圖只存布局。`ItemCatalog` 集中原料與礦物資料，採集和挖礦共用 `GatherSystem` 的計時與物件識別碼處理。
 - `LifeSystem` 管理名冊、跟隨與騎乘、族群、種植、冰火及離線結算。命名個體的長期資料由 `CompanionRoster` 持有，場景中只建立當下需要的個體。棲地尚未支援時保留原住處並收納。
 - `StoryRegistry` 驗證各資料包和前置關係，`StoryFacts` 唯讀查詢，`StoryEvents` 記錄每個事件及效果，`Restoration` 依紀錄重建局部變化。`WaterBody` 提供統一的水深和流速查詢。正式世界的溪流與試做場景的格狀水量模擬分開維護。

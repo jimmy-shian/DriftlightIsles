@@ -32,7 +32,10 @@ func _run() -> void:
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(DIR))
 	await _play()
 	_wipe(DIR)
-	_check("每段都跑完", _finished == 3, _finished)
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(DIR))
+	await _bring_back()
+	_wipe(DIR)
+	_check("每段都跑完", _finished == 4, _finished)
 	print("TEST_WORLDS ", "PASSED" if _failures == 0 else "FAILED", " checks=", _checks, " failures=", _failures)
 	quit(mini(_failures, 1))
 
@@ -163,6 +166,32 @@ func _play() -> void:
 	_check("確認後才清除", not FileAccess.file_exists(old) and panel._notice.text.contains("已清除 1 個"), panel._notice.text)
 	_game._on_sky_edge(true)
 	_check("高空邊界有圖示", _game.hud._toast_icon.texture == SoftTheme.glyph("wind_limit"))
+	await _close()
+	_finished += 1
+
+
+func _bring_back() -> void:
+	await _open()
+	_game.fishing.bag["fish_1"] = 5
+	_game.export_to(BACKUP)
+	_game.fishing.bag["fish_1"] = 9
+	_game.import_from(BACKUP)
+	_game._on_import_confirmed()
+	await _close()
+	await _open()
+	_check("匯入後使用備份內容", int(_game.fishing.bag["fish_1"]) == 5)
+	var panel: SettingsPanel = _game.hud._settings_panel
+	_game.hud.toggle_settings()
+	panel.show_page(SettingsPanel.PAGES.size())
+	panel.worlds_button.pressed.emit()
+	_check("世界清單列出匯入前的備份", panel._worlds.size() == 2 and panel._world_labels[1].text.contains("匯入前的備份") and panel.world_buttons[1].text == "還原" and not panel.world_buttons[1].disabled, panel._world_labels[1].text)
+	panel.world_buttons[1].pressed.emit()
+	await _close()
+	await _open()
+	_check("按還原就回到匯入前的世界", _game.save_path != SAVE and int(_game.fishing.bag["fish_1"]) == 9, _game.fishing.bag)
+	_check("匯入的世界仍然保留", int(SaveStore.load_from(SAVE)["fish"]["fish_1"]) == 5)
+	_check("還原後不再重複列出", WorldShelf.archives(SAVE).is_empty() and WorldShelf.rows(SAVE).size() == 2)
+	_check("不能還原清單外的檔案", WorldShelf.revive(SAVE, BACKUP)["error"] != "" and FileAccess.file_exists(BACKUP))
 	await _close()
 	_finished += 1
 

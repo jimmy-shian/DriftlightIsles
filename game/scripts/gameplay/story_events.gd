@@ -112,7 +112,7 @@ func evaluate() -> void:
 				touch("events")
 	if changed:
 		ledger_changed.emit()
-		_game.save.call_deferred()
+		_game.request_save()
 
 
 func commit_pending() -> void:
@@ -121,7 +121,7 @@ func commit_pending() -> void:
 		changed = _commit(id) or changed
 	if changed:
 		ledger_changed.emit()
-		_game.save.call_deferred()
+		_game.request_save()
 
 
 func save_key() -> String:

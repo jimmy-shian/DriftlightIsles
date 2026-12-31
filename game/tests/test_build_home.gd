@@ -66,8 +66,15 @@ func _check(label: String, passed: bool, detail: Variant = "") -> void:
 		_failures += 1
 
 
+func _written() -> void:
+	_check("操作後排入存檔", _game._asked_since >= 0 or _game._task != -1)
+	var from: int = Time.get_ticks_msec()
+	while Time.get_ticks_msec() - from < 15000 and (_game._asked_since >= 0 or _game._task != -1):
+		await process_frame
+
+
 func _saved() -> Dictionary:
-	return JSON.parse_string(FileAccess.get_file_as_string(SAVE))
+	return SaveStore.load_from(SAVE)
 
 
 func _held(state: Dictionary) -> Array[String]:
@@ -92,8 +99,9 @@ func _spend() -> void:
 	await _steps(4)
 	_check("土塊有落點", _build.valid, _build.placement_hint())
 	_hud.confirm_build()
+	await _written()
 	var state: Dictionary = _saved()
-	_check("放下當下就存檔，扣料與建物同時寫入", state["build"].size() == 1 and _held(state) == before and _game.inventory.count("soil") == 2, state["build"])
+	_check("放下後自動存檔，扣料與建物同時寫入", state["build"].size() == 1 and _held(state) == before and _game.inventory.count("soil") == 2, state["build"])
 	await _steps(4)
 	_hud.confirm_build()
 	await _steps(4)
@@ -112,6 +120,7 @@ func _spend() -> void:
 	_build.cancel()
 	_build.select_group(int(_build.export_state()[0]["group"]))
 	_build.save_plan()
+	await _written()
 	_check("藍圖寫入存檔", _saved().get("blueprints", {}).get("rows", []).size() == 1)
 
 
@@ -127,7 +136,8 @@ func _crash() -> void:
 		_build.select_group(group)
 		_build.remove_selected()
 	_check("重開後拆除退回全部", _game.inventory.count("soil") == 3 and _build.count() == 0, _game.inventory.count("soil"))
-	_check("退回後立即存檔", _held(_saved()) == before)
+	await _written()
+	_check("退回後自動存檔", _held(_saved()) == before)
 
 
 func _tray() -> void:
@@ -171,6 +181,7 @@ func _bag() -> void:
 	await _steps(2)
 	_check("有木枝就能轉換", (bag.convert_buttons["wood"] as Button).is_visible_in_tree())
 	bag._turn_into("wood")
+	await _written()
 	_check("轉成木板並存檔", _game.inventory.count("plank") == 4 and _game.inventory.count("wood") == 0 and _saved()["inventory"]["items"].any(func(row: Dictionary) -> bool: return row["kind"] == "plank"))
 	_check("用完後按鈕收起", not (bag.convert_buttons["wood"] as Button).visible)
 	_hud.go_back()

@@ -458,4 +458,4 @@ func _say(text: String) -> void:
 func _keep() -> void:
 	changed.emit()
 	if _awake:
-		game.save.call_deferred()
+		game.request_save()

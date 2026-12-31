@@ -3,6 +3,7 @@ extends RefCounted
 
 const INDEX_NAME: String = "index.json"
 const FIRST_NAME: String = "世界 1"
+const ARCHIVE_TAG: String = ".before-import-"
 const COPY_FAILED: String = "匯入失敗，目前的世界沒有變動。"
 
 
@@ -46,6 +47,30 @@ static func rows(main: String) -> Array[Dictionary]:
 			"version": SaveStore.version_of(data),
 		})
 	return result
+
+
+static func archives(main: String) -> Array[Dictionary]:
+	var result: Array[Dictionary] = []
+	for path: String in paths(main):
+		for file_name: String in DirAccess.get_files_at(path.get_base_dir()):
+			if not file_name.begins_with(path.get_file() + ARCHIVE_TAG):
+				continue
+			var full: String = path.get_base_dir().path_join(file_name)
+			var data: Variant = SaveStore._read_json_dict(full)
+			if data is Dictionary:
+				result.append({"path": full, "active": false, "readable": true, "archived": true, "name": name_of(data, path == main), "world_id": str(data.get("world_id", "")), "saved_at": data.get("saved_at", 0.0), "version": SaveStore.version_of(data)})
+	result.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return _stamp(a) > _stamp(b))
+	return result
+
+
+static func revive(main: String, archive: String) -> Dictionary:
+	if not archives(main).any(func(row: Dictionary) -> bool: return row["path"] == archive):
+		return {"error": SaveTransfer.DAMAGED, "path": ""}
+	var data: Dictionary = SaveStore.migrate(SaveStore._read_json_dict(archive))
+	var made: Dictionary = add(main, data)
+	if made["error"] == "":
+		SaveTransfer._discard(archive)
+	return made
 
 
 static func name_of(data: Dictionary, first: bool = false) -> String:
